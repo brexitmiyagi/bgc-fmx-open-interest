@@ -1,0 +1,14 @@
+line, period: BGC growth / TP ICAP growth / CME volume growth -> BGC minus TP ICAP, BGC minus CME
+  Rates, FY2025: BGC +15.9% / TP ICAP +11.8% / CME +3.6% -> +4.1 pts, +12.3 pts
+  FX & Money Markets, FY2025: BGC +19.4% / TP ICAP +2.2% / CME -4.9% -> +17.2 pts, +24.3 pts
+  Equities, FY2025: BGC +20.5% / TP ICAP +12.2% / CME +8.2% -> +8.3 pts, +12.3 pts
+  Credit, FY2025: BGC +2.9% / TP ICAP +15.2% (no CME line)
+  Energy & Commodities, FY2025: BGC +17.7% / TP ICAP -1.8% / CME +8.3% -> +19.5 pts, +9.4 pts
+  Parameta Solutions (external), FY2025: BGC +9.4% / TP ICAP +2.7% (no CME line)
+  Rates, H1 2026: BGC +15.9% / TP ICAP +10.0% / CME +8.9% -> +5.9 pts, +7.0 pts
+  FX & Money Markets, H1 2026: BGC +13.6% / TP ICAP +2.0% / CME -2.8% -> +11.6 pts, +16.4 pts
+  Equities, H1 2026: BGC +14.8% / TP ICAP +25.0% / CME +10.4% -> -10.2 pts, +4.4 pts
+  Credit, H1 2026: BGC +3.3% / TP ICAP +12.0% (no CME line)
+  Energy & Commodities, H1 2026: BGC +18.4% / TP ICAP +2.0% / CME +11.1% -> +16.4 pts, +7.3 pts
+BGC outgrew CME volume in every line CME measures, in both periods; it outgrew TP ICAP in rates, FX and energy, and lagged it in credit
+(both periods) and equities (H1 2026). TP ICAP credits its credit growth to the Vantage acquisition and its RealQ launch.

@@ -1,0 +1,26 @@
+energy 2023: reported growth +32.4%, less about $53m bought -> organic about +14.1%
+energy 2024: reported growth +25.1%, less about $40m bought -> organic about +14.9%
+energy 2025: reported growth +17.7%, less about $65m bought -> organic about +4.2%
+BGC growth minus TP ICAP growth (points):
+  rates     2022:  -8.6  2023: +11.3  2024:  +8.2  2025:  +4.1  H1 2026:  +5.9
+  fx        2022:  -9.5  2023:  +1.7  2024:  +9.9  2025: +17.2  H1 2026: +11.6
+  credit    2022: -13.6  2023:  +8.1  2024:  +2.0  2025: -12.3  H1 2026:  -8.7
+  equities  2022: -12.3  2023:  +4.6  2024:  -8.4  2025:  +8.3  H1 2026: -10.2
+  energy    2022:  +0.4  2023:  -3.8  2024: +12.9  2025:  +6.0  H1 2026: +16.4
+vs TP ICAP, by product: 20 year-pairs. After a lead, led again 9/13 (69%); lead as big or bigger 4/13 (31%). After lagging, led next year 6/7 (86%)
+vs CME volume, by product, 2012-2025: 32 year-pairs. After a lead, led again 10/16 (62%); lead as big or bigger 6/16 (38%). After lagging, led next year 10/16 (62%)
+BGC brokerage (CME-matched lines) growth minus CME volume growth, revenue-weighted: 2012 +6, 2016 -9, 2017 -3, 2018 -6, 2019 +13, 2020 +2, 2021 -2, 2022 -19, 2023 +4, 2024 +0, 2025 +10
+all lines together, consecutive years: 9 year-pairs. After a lead, led again 3/4 (75%); lead as big or bigger 1/4 (25%). After lagging, led next year 2/5 (40%)
+correlation of BGC's lead over CME with the change in the VIX, 11 years: -0.17
+segment model in-sample quarterly misses: autocorrelation lag 1 +0.32, lag 4 +0.85 (n=19); out of sample: too low in 2025 and again in 2026
+
+pooled: after a lead BGC led again in 19/29 year-pairs (66%); of those, the lead was as big or bigger in 53%
+share-gain weights from the data: stop 34%, half 31%, continue 34% (was 25/50/25 by judgement)
+
+robustness (pooled weights stop / smaller / full):
+  energy as reported (acquisitions included)    stop 26%, half 35%, continue 39% (was 25/50/25 by judgement)
+  without rates                                 stop 36%, half 32%, continue 32% (was 25/50/25 by judgement)
+  without fx                                    stop 38%, half 29%, continue 33% (was 25/50/25 by judgement)
+  without credit                                stop 33%, half 30%, continue 37% (was 25/50/25 by judgement)
+  without equities                              stop 27%, half 35%, continue 38% (was 25/50/25 by judgement)
+  without energy                                stop 40%, half 30%, continue 30% (was 25/50/25 by judgement)

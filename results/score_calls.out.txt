@@ -1,0 +1,5 @@
+2026-12-10  BGC Q4 2026      adjusted EPS                       mine 0.36 vs Street 0.345    rule: call is right if adjusted EPS >= $0.36                  resolves mid-Feb 2027 (Q4 2025 was reported 12 Feb 2026): open
+2026-12-10  BGC Q4 2026      revenue ($m)                       mine 856 vs Street 846.6     rule: inside my +/- $79m band (777-935)                       resolves mid-Feb 2027: open
+2026-12-10  BGC Q1 2027      revenue guidance midpoint ($m)     mine 939 vs Street 926.8     rule: below 900 moves me toward SELL; above 960 toward BUY    resolves mid-Feb 2027 (with Q4 results): open
+2026-12-10  BGC Q4 2026      ex-currency beat vs segment model  no point forecast            rule: below 5% fades the drift; above 10% keeps it            resolves mid-Feb 2027: open
+2026-12-10  TP ICAP FY2026   BGC lines ahead of TP ICAP (of 5)  no point forecast            rule: 3 or more behind moves me toward SELL                   resolves ~11 Mar 2027: open

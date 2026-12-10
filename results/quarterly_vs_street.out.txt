@@ -1,0 +1,8 @@
+quarter   my revenue    Street   diff  my EPS  Street
+4Q2026   $      856m $    847m  +1.1%  $ 0.36  $0.345
+1Q2027   $      939m $    927m  +1.3%  $ 0.39  $0.390
+2Q2027   $      931m $    918m  +1.3%  $ 0.39  $0.390
+3Q2027   $      923m $    911m  +1.3%  $ 0.39  $0.385
+4Q2027   $      950m $    938m  +1.3%  $ 0.40  $0.400
+2027     $    3,743m $  3,694m  +1.3%  $ 1.57  $1.565
+Quarterly EPS here excludes FMX's result, which is about zero in the middle path; the annual case figure in forecast_and_scenarios.py includes it.

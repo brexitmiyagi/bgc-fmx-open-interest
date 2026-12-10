@@ -1,0 +1,30 @@
+company                          stock pay / pre-stock-pay earnings stock pay / revenue P/E reported P/E ex acq. amort.
+BGC Group FY2025                          69%      11.1%    38.0x    32.1x
+Virtu Financial FY2025                    10%       2.8%    12.2x    11.7x
+StoneX Group FY Sep 2026                  10%        n/a     9.1x     8.7x
+Marex Group FY2025                        12%       2.1%    17.6x    17.3x
+TP ICAP FY2025                            22%       2.1%    13.8x    11.9x
+Compagnie Financiere Tradition FY2025          n/a        n/a    14.0x      n/a
+
+BGC trailing four quarters to 3Q2026 (owner_earnings.py): stock pay $325.5m vs GAAP net income for
+fully diluted shares $232.9m -> stock pay is 58% of pre-stock-pay earnings
+BGC price $11.77: 8.3x adjusted EPS $1.41 (stock pay added back), 19.7x GAAP-like $0.598, 17.8x owner EPS $0.663
+Tradition: stock pay and diluted EPS not in what I could read; P/E uses basic EPS
+
+Total pay (cash + stock) as % of revenue, and stock's share of that pay
+  BGC Group 9M 2026                        total pay 63.6% of revenue; stock 8.8% of revenue, 14% of pay
+  BGC Group 9M 2025                        total pay 63.7% of revenue; stock 10.7% of revenue, 17% of pay
+  TP ICAP FY2025                           total pay 63.1% of revenue; stock 2.1% of revenue, 3% of pay
+  TP ICAP FY2024                           total pay 62.3% of revenue; stock 1.5% of revenue, 2% of pay
+  Compagnie Financiere Tradition H1 2026   total pay 70.8% of revenue; stock 0.4% of revenue, 0% of pay
+  Compagnie Financiere Tradition H1 2025   total pay 69.1% of revenue; stock 0.2% of revenue, 0% of pay
+Stock pay reconciles: GAAP equity-based line FY2025 $329.6m - 9M 2025 $233.7m + 9M 2026 $232.2m = $328.1m trailing,
+the same as the adjusted-earnings add-back ($325.5m of stock pay + $2.6m allocations of net income).
+
+Total pay as % of revenue excluding data businesses
+  BGC Group 9M 2026                        66.3% (revenue ex data 2,526)
+  BGC Group 9M 2025                        66.8% (revenue ex data 2,083)
+  TP ICAP FY2025                           68.7% (revenue ex data 2,162)
+  TP ICAP FY2024                           68.1% (revenue ex data 2,062)
+  Compagnie Financiere Tradition H1 2026   70.8% (revenue ex data 598)
+  Compagnie Financiere Tradition H1 2025   69.1% (revenue ex data 580)

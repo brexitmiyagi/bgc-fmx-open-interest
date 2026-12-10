@@ -1,0 +1,12 @@
+2023: lent $77m, expensed $51m (ex one-off), average book $344m -> 14.9% of the book expensed
+2024: lent $20m, expensed $59m (ex one-off), average book $364m -> 16.3% of the book expensed
+2025: lent $154m, expensed $99m (ex one-off), average book $398m -> 24.7% of the book expensed
+2026 (9M annualized): lent $169m, expensed $91m, average book $471m -> 19.2%
+average 2023-2026: 18.8% of the book a year (range 14.9% to 24.7%), i.e. about 5.3 years to work through
+the rate has moved between years by more than half its level, so the years below are a guide to the order of magnitude, not a forecast
+book at 30 Sep 2026 $505.6m = $1.03 a share of pay already handed out
+  2027: about $95m of expense from today's book alone, $0.17 a share after adjusted tax
+  2028: about $77m of expense from today's book alone, $0.14 a share after adjusted tax
+  2029: about $63m of expense from today's book alone, $0.11 a share after adjusted tax
+9M 2026: cash lent $126.8m vs expensed $67.9m, so $58.9m of pay went out in cash ahead of the income statement
+That expense is already inside adjusted earnings as it amortizes (only the 2025 one-off was excluded), so owner earnings carry it; what they don't carry is the cash running ahead of it while the book grows.

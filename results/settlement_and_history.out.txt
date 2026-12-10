@@ -1,0 +1,4 @@
+SOFR 2026: 1396 of 2176 contract-days with trades settled by discretion (64%); 18 of 18 untraded contract-days too
+Treasury 2026: 135 of 811 contract-days with trades settled by discretion (17%); 1751 of 1751 untraded contract-days too
+FMX final-report SOFR open interest equals the CFTC's number on all 5 dates checked
+CME interest rate fees per contract: Q3 2025 $0.487, Q3 2026 $0.489 (+0.4%)

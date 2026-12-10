@@ -1,0 +1,14 @@
+history ($m): free cash flow, cash spent holding the count, owner cash flow
+  2023: FCF $345.3m; buybacks + award settlements $232.5m; diluted shares +4.4m at ~$5.50; cost of holding the count $256.7m; owner cash flow $+88.6m
+  2024: FCF $243.4m; buybacks + award settlements $401.1m; diluted shares -8.6m at ~$8.14; cost of holding the count $331.1m; owner cash flow $-87.7m
+  2025: FCF $328.4m; buybacks + award settlements $390.7m; diluted shares +1.3m at ~$9.00; cost of holding the count $402.4m; owner cash flow $-74.0m
+  9M 2026: FCF $348.2m; buybacks + award settlements $349.6m (diluted count 490.4m in Q4 2025, 492.2m in Q3 2026); owner cash flow about $-1.4m
+  2023 to 9M 2026 together: owner cash flow $-74m, while debt rose $724m from the end of 2022 (acquisitions $385m)
+compare: accounting stock pay 2025 $329.6m vs cash cost of holding the count $402.4m; 9M 2026 annualized $466.1m vs equity-based comp $309.6m
+
+2027E free cash flow before working capital $586m (three_statement_model.py); less the cost of holding the count ($402m as in 2025 to $466m at the 2026 pace) -> owner cash flow $120m to $184m, $0.24 to $0.37 a share, a 2.1% to 3.2% yield at $11.77
+  at TP ICAP's trailing FCF yield 3.48% (2026-12-05; payout of FCF 154%): $8.29 to $12.02 a share incl. FMX $1.29
+  at Compagnie Financiere Tradition's trailing FCF yield 5.25% (2026-10-18; payout of FCF 59%): $5.93 to $8.40 a share incl. FMX $1.29
+cash method range $5.93 to $12.02, midpoint $8.97 (-24%)
+Caveats: the peers' trailing cash flows swing with working capital (TP ICAP paid out 154% of its trailing FCF), and part of BGC's
+buyback spend offsets units granted in earlier years, so the cash view overstates the cost of one year's stock pay. I use it as a check.

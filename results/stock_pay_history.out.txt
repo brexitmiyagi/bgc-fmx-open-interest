@@ -1,0 +1,15 @@
+2020: revenue $2,056.8m, stock pay $169.5m; adjusted EPS $0.577, owner EPS $0.201
+2021: revenue $2,015.4m, stock pay $221.9m (+30.9% vs revenue -2.0%); adjusted EPS $0.649, owner EPS $0.172
+2022: revenue $1,795.3m, stock pay $237.8m (+7.2% vs revenue -10.9%); adjusted EPS $0.688, owner EPS $0.140
+2023: revenue $2,025.4m, stock pay $349.1m (+46.8% vs revenue +12.8%); adjusted EPS $0.816, owner EPS $0.052
+2024: revenue $2,262.8m, stock pay $364.9m (+4.5% vs revenue +11.7%); adjusted EPS $0.985, owner EPS $0.176
+2025: revenue $2,941.5m, stock pay $327.1m (-10.4% vs revenue +30.0%); adjusted EPS $1.183, owner EPS $0.452
+2020-2022: revenue fell each year (partly the Insurance sale) and stock pay rose each year, 169.5 -> 237.8.
+Over the same years adjusted EPS rose from $0.577 to $0.688 while owner EPS fell from $0.201 to $0.140.
+
+brokerage revenue excluding insurance vs equity-based comp (incl. allocations):
+  2020: brokerage ex insurance $1,736.6m (-4.1%), equity-based comp $183.5m (+10.8%)
+  2021: brokerage ex insurance $1,691.6m (-2.6%), equity-based comp $256.2m (+39.6%)
+  2022: brokerage ex insurance $1,646.8m (-2.6%), equity-based comp $251.1m (-2.0%)
+2019 to 2022: brokerage revenue ex insurance -9.1%, equity-based comp +51.6%. It fell 2.0% in 2022 including allocations;
+excluding allocations (a profit share, not pay) it rose 7.2% that year.

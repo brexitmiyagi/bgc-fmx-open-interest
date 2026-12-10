@@ -1,0 +1,8 @@
+2025 GAAP: pre-tax $213.9m, tax $67.2m, effective rate 31.4%; Pillar 2 added $3.2m (1.5 points)
+2025 adjusted: pre-tax $650.3m, tax $62.8m, rate 9.7%
+the adjusted tax charge is $-4.4m different from GAAP tax: adjusted earnings add back $436m of costs but keep their tax deductions
+stock pay $330m is the biggest of those costs; at 25% its deduction is worth about $82m, roughly the gap between a ~23% and a ~10% rate
+shifting pay from stock to cash, 2025 base:
+  $50m shifted: adjusted pre-tax $600.3m, same tax $62.8m, rate 10.5% (from 9.7%); adjusted post-tax -$50m = -$0.10 a share; owner earnings unchanged
+  $100m shifted: adjusted pre-tax $550.3m, same tax $62.8m, rate 11.4% (from 9.7%); adjusted post-tax -$100m = -$0.20 a share; owner earnings unchanged
+So the Street's adjusted EPS is the measure exposed to a change in pay mix. Owner earnings are not.

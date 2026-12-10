@@ -1,0 +1,2 @@
+shares_absorbed_per_year 30.54
+extra_cost_at_11.77 74.8

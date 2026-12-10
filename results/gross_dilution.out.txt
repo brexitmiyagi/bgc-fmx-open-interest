@@ -1,0 +1,12 @@
+gross dilution (RSUs granted, net of forfeitures, as % of counted shares at the start of the period)
+  2024: granted 22.5m, forfeited 1.8m -> 4.0% of 512m
+  2025: granted 20.7m, forfeited 1.7m -> 3.8% of 499m
+  9M2026: granted 18.2m, forfeited 1.4m -> 3.4% of 488m (4.6% a year)
+
+what the cash bought ($m, at each period's average buyback price)
+  2024: spent 401.1 = offsetting new grants 171.8 (43%) + net reduction in claims 137.0 (34%) + other issuance and timing 92.4 (23%)
+  2025: spent 390.7 = offsetting new grants 177.9 (46%) + net reduction in claims 111.8 (29%) + other issuance and timing 101.0 (26%)
+  9M2026: spent 349.6 = offsetting new grants 191.4 (55%) + net reduction in claims 0.0 (0%) + other issuance and timing 158.2 (45%)
+  2024 to 9M 2026: spent 1,141 = grants 541 (47%) + net reduction 249 (22%) + other 352 (31%)
+
+RSU forfeiture rate (forfeited / opening + granted, annualized): 2.1%, 1.8%, 1.9%; average 1.9% a year

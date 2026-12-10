@@ -1,0 +1,12 @@
+2026Q1: my ADV 39,235 vs BGC 'SOFR ADV climbed to more than 39,000 contracts' -> ok
+2026Q2: my ADV 53,847 vs BGC 'second quarter ADV of approximately 54,000 contracts' -> ok
+2026Q3: my ADV 80,332 vs BGC 'ADV of more than 80,000 contracts' -> ok
+2026-09: my ADV 111,526 vs BGC 'an average of 112,000 contracts per day in September' -> ok
+Q1 quarter-end OI 142739 vs 'approximately 143,000' -> ok
+Q2 quarter-end OI 140079 vs 'more than 140,000' -> ok
+8 Dec contract file ties to the snapshot -> ok
+9M 2026 equity comp 232.180 -> ok
+Q3 equity comp components sum to 73.182 -> ok
+Q3 GAAP pre-tax + adjustments = adjusted pre-tax -> ok
+Q3 post-tax adjusted earnings reconcile -> ok
+all tie-outs passed

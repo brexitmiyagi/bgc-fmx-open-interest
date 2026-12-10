@@ -1,0 +1,42 @@
+1. Out of sample: fitted on 1Q2021-4Q2024, predicting 2025
+  1Q2025: predicted $562.2m, actual $643.1m, actual vs model +14.4%
+  2Q2025: predicted $686.5m, actual $755.4m, actual vs model +10.0%
+  3Q2025: predicted $648.3m, actual $707.4m, actual vs model +9.1%
+  4Q2025: predicted $665.2m, actual $731.4m, actual vs model +10.0%
+  full year 2025 brokerage + data: predicted $2,562m, actual $2,837m (+10.7%); mean absolute quarterly miss 10.9%
+   and fitted on 1Q2021-4Q2025, predicting 1Q-3Q 2026
+  1Q2026: predicted $805.1m, actual $930.3m, actual vs model +15.5%
+  2Q2026: predicted $729.7m, actual $808.1m, actual vs model +10.7%
+  3Q2026: predicted $749.4m, actual $809.0m, actual vs model +8.0%
+  nine months 2026: predicted $2,284m, actual $2,547m (+11.5%)
+  both out-of-sample years: the model was too low in all 7 quarters; mean miss +11.1%
+  1Q2026 ex currency: currency $+26.1m, actual less currency vs model +12.3%
+  2Q2026 ex currency: currency $+2.2m, actual less currency vs model +10.4%
+  3Q2026 ex currency: currency $-0.9m, actual less currency vs model +8.1%
+  ex currency (2025 left as reported, no constant-currency data): mean miss all 7 quarters +10.6%; last four +10.2%; last two +9.3%
+  drift used for 2027: +9.3% (last two quarters ex currency) instead of +11.1% (all seven, with currency)
+2. Error on total brokerage + data revenue, all quarters, full-sample fit
+  in-sample: standard deviation of the quarterly total miss 7.1% (n=23)
+  used for the Q4 band: 11.1% of revenue (the larger of in-sample sd and the out-of-sample mean absolute miss)
+3. BGC's revenue guidance vs reported revenue
+  1Q2023: guided $515-565m, reported $532.9m (-1.3% vs midpoint)
+  2Q2023: guided $450-500m, reported $493.1m (+3.8% vs midpoint)
+  3Q2023: guided $445-500m, reported $482.7m (+2.2% vs midpoint)
+  4Q2023: guided $450-500m, reported $516.8m (+8.8% vs midpoint)
+  1Q2024: guided $560-610m, reported $578.6m (-1.1% vs midpoint)
+  2Q2024: guided $520-570m, reported $550.8m (+1.1% vs midpoint)
+  3Q2024: guided $505-555m, reported $561.1m (+5.9% vs midpoint)
+  4Q2024: guided $545-595m, reported $572.3m (+0.4% vs midpoint)
+  1Q2025: guided $610-660m, reported $664.2m (+4.6% vs midpoint)
+  2Q2025: guided $715-765m, reported $784.0m (+5.9% vs midpoint)
+  3Q2025: guided $715-765m, reported $736.8m (-0.4% vs midpoint)
+  4Q2025: guided $720-770m, reported $756.4m (+1.5% vs midpoint)
+  1Q2026: guided $860-920m, reported $955.5m (+7.4% vs midpoint)
+  2Q2026: guided $785-845m, reported $845.5m (+3.7% vs midpoint)
+  3Q2026: guided $775-835m, reported $832.6m (+3.4% vs midpoint)
+  above the midpoint in 12 of 15
+  15 quarters: above the top of the range 6, below the bottom 0; average +3.1% vs midpoint (median +3.4%); pre-tax AE above the top 3
+  Q4 2026 guidance midpoint $835m; at the average past gap: $861m
+4. BGC against the Street (Seeking Alpha consensus, usually 2 analysts)
+  13 quarters: revenue beat 12, average +2.0%; EPS met or beat 13, beat by 1.5 cents or more 3
+  Q4 2026 Street: revenue $846.6m, EPS $0.345; at the average past revenue beat $864m

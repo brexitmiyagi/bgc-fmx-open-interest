@@ -1,0 +1,7 @@
+drift -> expected value, 12-month target, rating (history distribution)
+   0.0% none                         expected value $9.39, target $10.14, SELL
+   9.3% last two ex currency (used)  expected value $10.45, target $11.29, HOLD
+  10.2% last four ex currency        expected value $10.55, target $11.41, HOLD
+  10.6% all seven ex currency        expected value $10.60, target $11.46, HOLD
+  11.1% all seven with currency      expected value $10.65, target $11.52, HOLD
+default rerun: expected value $10.44, HOLD

@@ -1,0 +1,13 @@
+Q4 2026 drivers so far: cme_rates_adv_k 17,704.8, cme_energy_adv_k 2,652.4, cme_fx_adv_k 1,039.8, vix_avg 20.3, ovx_avg 51.2
+  rates: $232.1m
+  ecs: $166.0m
+  fx: $120.0m
+  equities: $75.0m
+  credit: $75.0m
+  data_network_posttrade: $39.5m
+model Q4 2026 revenue: brokerage+data $707.6m + OTC $120m (assumed) + other $28.8m = $856m
+band from the measured total error (11.1% of brokerage + data revenue): +/- $79m (the segment-by-segment band, wrongly assuming independence, would be +/- $29m)
+with Q3's ex-currency beat carried forward (+2.8%): $880m
+BGC guidance: $805m-$865m (midpoint $835m)
+  pre-tax AE at model revenue: $197m (guidance $178m-$196m)
+  pre-tax AE at model + Q3 beat revenue: $203m (guidance $178m-$196m)

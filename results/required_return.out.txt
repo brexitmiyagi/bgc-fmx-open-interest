@@ -1,0 +1,10 @@
+2027 P/E on BGC's comparable basis, consensus growth, implied return r = E/P + g (revenue growth)
+  BGC                               12.1x  revenue growth +5.8%  EPS growth +9.1%  P/E per point of EPS growth 1.33  implied return 14.1%
+  TP ICAP                           10.0x  revenue growth +2.3%  EPS growth +7.0%  P/E per point of EPS growth 1.43  implied return 12.3%
+  Compagnie Financiere Tradition    12.4x  revenue growth +5.1%  EPS growth +12.9%  P/E per point of EPS growth 0.96  implied return 13.2%
+On its own consensus growth BGC is not priced to return less than its peers. That earlier claim was circular and is withdrawn.
+But a year of consensus growth is not a perpetual rate. The non-circular question: what long-run growth does BGC's
+price need, if investors want the same return from it as they want from each peer?
+  at TP ICAP's implied 12.3%: BGC needs 4.0% a year forever
+  at Compagnie Financiere Tradition's implied 13.2%: BGC needs 4.9% a year forever
+  BGC's 2027 consensus revenue growth is 5.8%; brokerage revenue fell in 1 of the last 4 years and long-run CME rates volume grew about 5% a year 2008-2025

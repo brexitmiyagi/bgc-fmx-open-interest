@@ -1,0 +1,13 @@
+2023-12-31: fails to deliver $182m, fails to receive $172m, net $10m; interest rate swap notional $34.3bn
+2024-12-31: fails to deliver $213m, fails to receive $201m, net $12m; interest rate swap notional $0.5bn
+2025-03-31: fails to deliver $1,106m, fails to receive $1,063m, net $43m; interest rate swap notional $23.9bn
+2025-06-30: fails to deliver $775m, fails to receive $748m, net $28m; interest rate swap notional $52.3bn
+2025-09-30: fails to deliver $1,715m, fails to receive $1,506m, net $209m; interest rate swap notional $72.3bn
+2025-12-31: fails to deliver $285m, fails to receive $275m, net $10m; interest rate swap notional $0.0bn
+2026-03-31: fails to deliver $1,615m, fails to receive $1,485m, net $130m; interest rate swap notional $25.4bn
+2026-06-30: fails to deliver $1,499m, fails to receive $1,440m, net $59m; interest rate swap notional $14.3bn
+2026-09-30: fails to deliver $1,400m, fails to receive $1,343m, net $58m; interest rate swap notional $70.6bn
+Quarter-ends in 2025-2026 carry $0.8bn-$1.7bn of gross fails; year-ends $0.2bn-$0.3bn. The net is small ($10m-$209m).
+Q3 2025 was higher than Q3 2026, so the rise from December 2025 is the year-end low, not new risk.
+Interest rate swap notional swings too ($34.3bn at end-2023, $0.5bn end-2024, zero end-2025, $70.6bn at Q3 2026; fair value $1.5m),
+consistent with matched client trades around quarter-ends. BGC's year-end balance sheet is its smallest.

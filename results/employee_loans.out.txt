@@ -1,0 +1,24 @@
+Loan book (loans, forgivable loans and other receivables from employees and partners):
+  2018: $216.9m
+  2019: $315.6m
+  2020: $408.1m
+  2021: $287.0m
+  2022: $319.6m
+  2023: $367.8m
+  2024: $360.1m
+  2025: $436.1m
+  9M2026: $505.6m
+  2018: book as % of revenue 11.2%
+  2019: book as % of revenue 15.0%
+  2020: book as % of revenue 19.8%
+  2021: book as % of revenue 14.2%
+  2022: book as % of revenue 17.8%
+  2023: book as % of revenue 18.2%
+  2024: book as % of revenue 15.9%
+  2025: book as % of revenue 14.8%
+  9M2026: book as % of revenue 14.9%
+  Sep 30 2026 book $505.6m = $1.03 a share; up $69.6m in nine months
+Trailing four quarters: net cash lent $136.8m; loan comp expense $147.1m, of which $41.8m forgiveness left out of adjusted earnings, so $105.3m inside it
+9M 2026: net cash lent $126.8m vs loan comp expense $67.9m
+Loan forgiveness left out of adjusted earnings 2020-2025: $186.3m (Q4 2021 $116.6m + $26.3m, both inside the $168.6m the FY2021 10-K ties to the Insurance sale; 2022 $1.6m; Q4 2025 $41.8m)
+Other compensation charges left out of adjusted earnings 2020-2025: total $354.1m, by year [37.209, 208.751, -19.323, 3.004, 5.469, 118.983]

@@ -1,0 +1,22 @@
+excluded from every share count because not yet earned (m shares): 2020 27.7, 2021 36.4, 2022 50.2, 2023 63.3, 2024 59.6, 2025 59.1, Sep 2026 63.5
+
+period end    Class A  Class B part. RSUs  counted  not yet earned all claims
+2023-12-31      390.1    109.5       12.7    512.2            63.3      575.5
+2024-12-31      374.3    109.5       15.6    499.4            59.6      559.0
+2025-03-31      378.1    109.5       15.6    503.2            53.3      556.5
+2025-06-30      366.2    109.5       15.4    491.0            54.2      545.2
+2025-09-30      365.9    109.5       15.6    491.0            55.9      546.9
+2025-12-31      363.2    109.5       15.3    487.9            59.1      547.0
+2026-03-31      369.4    109.5       15.8    494.7            57.8      552.5
+2026-06-30      363.2    109.5       16.2    488.9            64.0      552.9
+2026-09-30      358.3    109.5       15.7    483.5            63.5      547.0
+
+change in claims vs cash spent on buybacks and award tax settlements:
+  2023-12 to 2024-12: counted shares -12.9m, all claims -16.6m (-2.9%); cash $401.1m; $24 per share removed
+  2024-12 to 2025-12: counted shares -11.4m, all claims -11.9m (-2.1%); cash $390.7m; $33 per share removed
+  2025-12 to 2026-09: counted shares -4.4m, all claims -0.0m (-0.0%); cash $349.6m; no net reduction
+
+Sep 2026: 63.5m shares granted but not yet earned sit outside the 483.5m counted, 13.1% more; worth $747m at $11.77. Up from 27.7m at the end of 2020.
+The stock pay expense for these is already being recognised over their vesting, so owner earnings carry it. The cash
+to neutralise them comes later, at the share price when they vest, which is why the cash cost runs above the expense.
+Note: weighted-average counts (490.4m in Q4 2025, 492.2m in Q3 2026) suggest a rise; at period ends the counted shares fell.

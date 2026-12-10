@@ -1,0 +1,12 @@
+period,line,bgc_growth_pct,tp_icap_cc_growth_pct,gap_pts,bgc_basis
+FY2025,Rates,15.9,11.8,4.1,BGC US$ reported
+FY2025,FX & Money Markets,19.4,2.2,17.1,BGC US$ reported
+FY2025,Equities,20.5,12.2,8.3,BGC US$ reported
+FY2025,Credit,2.9,15.2,-12.3,BGC US$ reported
+FY2025,Energy & Commodities,17.7,-1.8,19.5,BGC US$ reported ex OTC
+FY2025,Parameta Solutions (external),9.4,2.7,6.8,BGC US$ reported
+H1 2026,Rates,15.9,10.0,5.9,BGC constant currency
+H1 2026,FX & Money Markets,13.6,2.0,11.6,BGC constant currency
+H1 2026,Equities,14.8,25.0,-10.2,BGC constant currency
+H1 2026,Credit,3.3,12.0,-8.7,BGC constant currency
+H1 2026,Energy & Commodities,18.4,2.0,16.4,"BGC reported, ex OTC Global (Q2 2026 OTC assumed $120m)"

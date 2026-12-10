@@ -1,0 +1,5 @@
+assumption,w_stop,w_half,w_continue,expected_value,p_above_price,rating
+0.7x (revenue = 1.43 x price),0.3448,0.3448,0.3103,10.364,0.3231,SELL
+1.0x (used),0.3448,0.3103,0.3448,10.4747,0.3561,HOLD
+1.5x (revenue = 0.67 x price),0.2581,0.3548,0.3871,10.8703,0.4,HOLD
+no adjustment (energy as reported),0.26,0.35,0.39,10.874,0.4027,HOLD

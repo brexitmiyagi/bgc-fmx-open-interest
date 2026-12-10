@@ -1,0 +1,39 @@
+2027 consensus P/E (price / consensus EPS, same currency)
+  TP ICAP                          interdealer 2026E   9.3x  2027E   8.7x; on BGC's comparable basis 10.0x
+  Compagnie Financiere Tradition   interdealer 2026E  14.0x  2027E  12.4x; on BGC's comparable basis 12.4x
+  Tradeweb                         us_bracket  2026E  31.5x  2027E  27.4x
+  MarketAxess                      us_bracket  2026E  21.2x  2027E  19.2x
+  Virtu Financial                  us_bracket  2026E   8.3x  2027E   8.5x
+  Marex Group                      us_bracket  2026E  10.8x  2027E   9.4x
+interdealer range 10.0x-12.4x, midpoint 11.2x. Both trade with discounts of their own (TP ICAP's UK listing; Tradition is thinly traded and controlled by its parent)
+
+BGC 2027 comparable EPS (owner earnings ex FMX + $0.065 after-tax amortization):
+  bear: revenue $3,174m, adjusted EPS $1.32, comparable EPS $0.631; at 10.0x $6.71, 11.2x $7.47, 12.4x $8.24 (FMX $0.40)
+  base: revenue $3,667m, adjusted EPS $1.53, comparable EPS $0.833; at 10.0x $9.09, 11.2x $10.11, 12.4x $11.12 (FMX $0.77)
+  bull: revenue $3,904m, adjusted EPS $1.64, comparable EPS $0.916; at 10.0x $11.80, 11.2x $12.91, 12.4x $14.02 (FMX $2.65)
+weighted 20%/55%/25% at 11.2x: value $10.28; 12-month target $11.11; 
+  at the top of the peer range (12.4x): target $12.19
+bear case at other multiples (scenario_history.py): BGC's own soft-year ratio 0.74 -> 8.2x $5.60; midpoint 11.2x $7.47 (used); a trough premium at the top of the range 12.4x $8.24
+downside to bear / upside to bull from $11.77: -37% / +10%; probability-weighted value -13%
+rating rule: BUY if the probability-weighted value is more than 10% above the price, SELL if more than 10% below
+price $11.77, weighted value -12.6% -> SELL (+6% vs 12-month target)
+  at the top of the peer range (12.4x) for every case: weighted value -4.2% -> HOLD
+
+The multiple matters most: base-case value at each multiple of 2027 comparable EPS
+  9x: $8.27
+  10x: $9.10
+  11x: $9.94
+  12x: $10.77
+  13x: $11.60
+  14x: $12.43
+  15x: $13.27
+  16x: $14.10
+  17x: $14.93
+  each 1x is worth $0.83 a share
+
+What $11.77 implies
+  bear: 18.0x 2027 comparable EPS; at a 8.88% cost of equity that's perpetual growth of 3.3%
+  base: 13.2x 2027 comparable EPS; at a 8.88% cost of equity that's perpetual growth of 1.3%
+  bull: 10.0x 2027 comparable EPS; at a 8.88% cost of equity that's perpetual growth of -1.2%
+  interdealer peers at 11.2x: about -0.0% on the same formula
+Headline multiples: 2026E adjusted EPS $1.435 (Street) -> 8.2x; trailing comparable $0.598 -> 19.7x; 2027 base comparable $0.833 -> 14.1x

@@ -1,0 +1,24 @@
+FMX partners' price: $171.7m for up to 36.05% = $476m effective, 3.9x FMX's run-rate revenue ($122m); headline $666.7m = 5.5x
+bear: revenue $3,174m, pre-tax AE $726m (FMX -10.7m), adjusted EPS $1.32, owner EPS $0.552; broker $9.63 + FMX $0.40 (2.0x revenue, BGC 74.25%) = $10.04
+base: revenue $3,667m, pre-tax AE $848m (FMX +0.3m), adjusted EPS $1.53, owner EPS $0.769; broker $13.07 + FMX $0.77 (3.9x revenue, BGC 63.95%) = $13.84
+bull: revenue $3,904m, pre-tax AE $911m (FMX +17.3m), adjusted EPS $1.64, owner EPS $0.874; broker $14.47 + FMX $2.65 (11.3x revenue, BGC 63.95%) = $17.13
+
+CROSS-CHECK (the main valuation is peer_valuation.py): broker valued at 17.0x 2027 owner earnings (CAPM 8.88%, growth 3%)
+CAPM cross-check, weights (0.25, 0.5, 0.25): value $13.71, 12-month target $14.85, BUY under $11.14, SELL over $18.56  <- used
+CAPM cross-check, weights (0.35, 0.5, 0.15): value $13.00, 12-month target $14.08, BUY under $10.56, SELL over $17.60
+CAPM cross-check, weights (0.15, 0.5, 0.35): value $14.42, 12-month target $15.62, BUY under $11.72, SELL over $19.53
+CAPM cross-check target $14.85; the rating comes from peer_valuation.py
+
+Street 2027: revenue $3,683m, EPS $1.57. On my cost line, $3,683m of revenue gives EPS $1.54
+bridge: Street $1.57 -> revenue gap ($16m) -0.01... margin/other -0.03; my base $1.53
+  i.e. revenue explains $0.01 of the $0.04 gap, the Street's higher margin the other $0.03
+
+sensitivity of the base-case value (no FMX change): rows = revenue vs base, cols = incremental margin
+['-5.0%', 12.6, 12.44, 12.26]
+['-2.5%', 13.22, 13.14, 13.05]
+['+0.0%', 13.84, 13.84, 13.84]
+['+2.5%', 14.46, 14.54, 14.63]
+['+5.0%', 15.08, 15.24, 15.42]
+
+Cantor relationship, 2025: BGC charged $141.9m + $4.0m collateral, paid $18.7m back for services; net $127.2m = $0.26/share pre-tax, already inside adjusted earnings
+net debt $953m ($1.94/share) is in the broker's earnings through interest, so not subtracted again

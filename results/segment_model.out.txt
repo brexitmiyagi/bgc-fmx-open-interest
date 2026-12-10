@@ -1,0 +1,47 @@
+rates: n=23, R2=0.83, resid sd=0.086 (log), const=+0.062, trend/qtr=+0.012, cme_rates_adv_k=+0.522
+ecs: n=23, R2=0.97, resid sd=0.061 (log), const=-0.494, trend/qtr=+0.034, cme_energy_adv_k=+0.673, ovx_avg=-0.123
+fx: n=23, R2=0.80, resid sd=0.090 (log), const=+4.331, trend/qtr=+0.025, cme_fx_adv_k=-0.018
+equities: n=23, R2=0.34, resid sd=0.123 (log), const=+3.098, trend/qtr=+0.013, vix_avg=+0.305
+credit: n=23, R2=0.02, resid sd=0.149 (log), const=+4.242, trend/qtr=+0.003
+data_network_posttrade: n=18, R2=0.93, resid sd=0.039 (log), const=+3.062, trend/qtr=+0.027
+for reference only, 2027 CME rates ADV scaled to debt: bear 16,087k, base 17,011k, bull 18,044k
+bull 2027 brokerage+data revenue $3,459m: rates 911, ecs 1,266, fx 511, equities 300, credit 302, data_network_posttrade 169
+base 2027 brokerage+data revenue $3,251m: rates 851, ecs 1,158, fx 489, equities 290, credit 301, data_network_posttrade 161
+bear 2027 brokerage+data revenue $3,058m: rates 796, ecs 1,060, fx 469, equities 281, credit 299, data_network_posttrade 154
+2026E total revenue $3,469m (nine months $2,633.6m + Q4 guidance midpoint $835m)
+pre-tax AE = -16.1 + 0.249 x revenue (quarterly, 2022-2026): incremental margin 24.9%
+2026 Q1-Q3 brokerage + data revenue: fitted $2,408.2m vs actual $2,547.4m (-5.5%)
+in-sample 2026 calibration 1.058 (not used); out-of-sample drift used 1.093
+bull: model $3,459m x 1.093 = $3,779m
+base: model $3,251m x 1.093 = $3,552m
+bear: model $3,058m x 1.000 = $3,058m
+brokerage revenue 2022: $1,646.9m (-2.6% vs 2021)
+brokerage revenue 2023: $1,832.5m (+11.3% vs 2022)
+brokerage revenue 2024: $2,038.1m (+11.2% vs 2023)
+brokerage revenue 2025: $2,698.3m (+32.4% vs 2024)
+years with a fall: 1 of 4
+
+nine months revenue: 2026 $2,633.6m vs 2025 $2,185.0m (+20.5%); OTC $378.4m vs $227.2m (2026 Q2-Q3 estimated)
+excluding OTC: +15.2%; OTC explains $151.2m of the $448.6m increase (34%)
+  rates: $697.7m vs $596.8m (+16.9%)
+  ecs: $892.6m vs $653.1m (+36.7%) (ex-OTC +20.7%)
+  fx: $371.2m vs $325.2m (+14.1%)
+  credit: $240.8m vs $231.3m (+4.1%)
+  equities: $237.8m vs $197.2m (+20.6%)
+
+2026 Q1-Q3 beat versus the model, by segment (US$ m): actual - fitted = currency + rest
+  rates: 697.7 - 643.6 = +54.1 (currency +12.5, rest +41.7)
+  ecs: 892.6 - 879.4 = +13.2 (currency +4.4, rest +8.9)
+  fx: 371.2 - 341.0 = +30.2 (currency +2.0, rest +28.2)
+  equities: 237.8 - 210.6 = +27.2 (currency +2.9, rest +24.3)
+  credit: 240.8 - 221.3 = +19.5 (currency +5.6, rest +13.8)
+  data_network_posttrade: 107.3 - 112.3 = -5.0 (currency +0.0, rest -5.1)
+  total beat +139.2m, of which currency +27.4m (20%); OTC assumed $120m a quarter in Q2-Q3: each $10m a quarter higher would move $20m of 'rest' into OTC
+  1Q2026: beat +78.9m, currency +26.1m
+  2Q2026: beat +39.1m, currency +2.2m
+  3Q2026: beat +21.2m, currency -0.9m
+
+ECS ex-OTC (log) explained by: trend only R2 0.893; trend + CME energy ADV 0.962; trend + OVX 0.894; all three 0.969
+corr(CME energy ADV, OVX) = +0.25
+Q1 2026 vs Q4 2025: ECS ex-OTC 191.6 vs 143.0 (+34%); CME energy ADV 3985 vs 2523 (+58%); OVX 64.578 vs 34.529
+Q3 2026: ECS ex-OTC 167.1 (OTC assumed 120); CME energy ADV 2665; OVX 53.437

@@ -1,0 +1,28 @@
+
+CME Treasury futures (6 contracts), 2026-12-01: OI 23,718,513, traders [253, 201, 471, 440, 226, 450], top-4 gross long/short % None
+  long: Asset managers 61.0%, Leveraged funds 9.2%, Dealers 2.0%, Other reportable 3.6%, Non-reportable 7.1%, Spreading (all reportable groups) 17.1%, Dealers incl. their spreads 2.5%
+  short: Asset managers 18.6%, Leveraged funds 39.6%, Dealers 13.3%, Other reportable 5.2%, Non-reportable 6.2%, Spreading (all reportable groups) 17.1%, Dealers incl. their spreads 13.8%
+
+CME SOFR-3M, 2026-12-01: OI 13,478,874, traders [834], top-4 gross long/short % ('18.9', '21.1')
+  long: Asset managers 13.9%, Leveraged funds 7.5%, Dealers 36.2%, Other reportable 0.9%, Non-reportable 0.2%, Spreading (all reportable groups) 41.3%, Dealers incl. their spreads 51.6%
+  short: Asset managers 11.5%, Leveraged funds 25.7%, Dealers 19.2%, Other reportable 2.1%, Non-reportable 0.2%, Spreading (all reportable groups) 41.3%, Dealers incl. their spreads 34.6%
+
+FMX SOFR-3M, 2026-12-01: OI 186,412, traders [20], top-4 gross long/short % ('68.2', '75.3')
+  long: Asset managers 0.0%, Leveraged funds 1.8%, Dealers 64.9%, Other reportable 0.0%, Non-reportable 0.0%, Spreading (all reportable groups) 33.3%, Dealers incl. their spreads 84.6%
+  short: Asset managers 0.0%, Leveraged funds 8.7%, Dealers 58.0%, Other reportable 0.0%, Non-reportable 0.0%, Spreading (all reportable groups) 33.3%, Dealers incl. their spreads 77.7%
+
+FMX SOFR-3M in the COT report: 13 weeks, first 2026-08-25 last 2026-12-01
+Tuesdays missing between first and last appearance: ['2026-09-15', '2026-09-22']
+2026-08-25 OI 167749 traders 21 asset mgr long 0 short 0
+2026-09-01 OI 180080 traders 20 asset mgr long 0 short 0
+2026-09-08 OI 189554 traders 21 asset mgr long 0 short 0
+2026-09-29 OI 154665 traders 20 asset mgr long 0 short 0
+2026-10-06 OI 154636 traders 20 asset mgr long 0 short 0
+2026-10-13 OI 162558 traders 20 asset mgr long 0 short 0
+2026-10-20 OI 155052 traders 20 asset mgr long 0 short 0
+2026-10-27 OI 154034 traders 20 asset mgr long 0 short 0
+2026-11-03 OI 162811 traders 20 asset mgr long 0 short 0
+2026-11-10 OI 169296 traders 20 asset mgr long 0 short 0
+2026-11-17 OI 176248 traders 20 asset mgr long 0 short 0
+2026-11-24 OI 184615 traders 20 asset mgr long 0 short 0
+2026-12-01 OI 186412 traders 20 asset mgr long 0 short 0

@@ -1,0 +1,51 @@
+value per share adjusted for already-expensed awards outside the share count: x 0.940
+check: 2026 activity held, full trend and drift -> revenue $3,894m vs bull case $3,904m
+
+17 activity years x 3 share-gain paths, drift 9.3%, broker at 11.2x
+  2009 activity (CME rates -30%): revenue $3,698m; value stop $7.61 / half $9.65 / continue $11.74
+  2010 activity (CME rates +28%): revenue $4,019m; value stop $8.97 / half $11.18 / continue $13.31
+  2011 activity (CME rates +11%): revenue $3,879m; value stop $8.39 / half $10.51 / continue $12.62
+  2012 activity (CME rates -20%): revenue $3,629m; value stop $7.33 / half $9.33 / continue $11.40
+  2013 activity (CME rates +22%): revenue $3,896m; value stop $8.46 / half $10.59 / continue $12.70
+  2014 activity (CME rates +19%): revenue $3,849m; value stop $8.26 / half $10.37 / continue $12.47
+  2015 activity (CME rates -4%): revenue $3,866m; value stop $8.33 / half $10.45 / continue $12.55
+  2016 activity (CME rates +12%): revenue $4,018m; value stop $8.96 / half $11.17 / continue $13.30
+  2017 activity (CME rates +9%): revenue $3,888m; value stop $8.42 / half $10.55 / continue $12.67
+  2018 activity (CME rates +22%): revenue $3,919m; value stop $8.56 / half $10.70 / continue $12.80
+  2019 activity (CME rates +4%): revenue $3,725m; value stop $7.74 / half $9.78 / continue $11.86
+  2020 activity (CME rates -22%): revenue $3,674m; value stop $7.53 / half $9.54 / continue $11.61
+  2021 activity (CME rates +15%): revenue $3,797m; value stop $8.04 / half $10.12 / continue $12.22
+  2022 activity (CME rates +18%): revenue $3,809m; value stop $8.10 / half $10.18 / continue $12.26
+  2023 activity (CME rates +16%): revenue $3,891m; value stop $8.43 / half $10.57 / continue $12.68
+  2024 activity (CME rates +10%): revenue $3,967m; value stop $8.75 / half $10.93 / continue $13.06
+  2025 activity (CME rates +4%): revenue $3,877m; value stop $8.38 / half $10.50 / continue $12.61
+share-gain weights from the data 34%/31%/34% (used): expected value $10.36 (-12.0%); median $10.50; 10th pct $8.04, 90th $12.70; P(value above $11.77) 28%
+my old judgement 25/50/25: expected value $10.36 (-12.0%); median $10.50; 10th pct $8.26, 90th $12.67; P(value above $11.77) 21%
+equal share-gain weights: expected value $10.36 (-12.0%); median $10.50; 10th pct $8.10, 90th $12.68; P(value above $11.77) 27%
+pessimistic 50/50/0: expected value $9.31 (-20.9%); median $8.97; 10th pct $7.74, 90th $10.70; P(value above $11.77) 0%
+optimistic 0/50/50: expected value $11.41 (-3.0%); median $11.18; 10th pct $9.78, 90th $12.80; P(value above $11.77) 41%
+only years after a 10%+ rates rise (9, like 2026): expected value $10.29 (-12.5%); median $10.45; 10th pct $8.10, 90th $12.67; P(value above $11.77) 31%
+
+model error: 16 four-quarter blocks of in-sample misses, sd 3.1% of revenue, range -3.9% to +5.9%
+multiple tied to the outcome, without the model error: expected value $10.43 (the Excel Distribution sheet)
+with the multiple tied to the outcome (10.0x / 11.2x / 12.4x) and the model's error: expected value $10.44 (-11.3%); median $10.30; 10th pct $7.08, 90th $13.97; 5th $6.74, 95th $14.53; P(value above $11.77) 35% across 816 outcomes
+probability by value bucket (honest version): $6-7: 8%, $7-8: 20%, $8-9: 7%, $9-10: 9%, $10-11: 15%, $11-12: 6%, $12-13: 8%, $13-14: 16%, $14-15: 8%, $15-16: 2%
+volatility and share gains: share_gain_persistence.py finds a correlation of -0.17 between BGC's lead and the VIX change, so the paths stay independent
+the rule turns BUY below $8.98 (65% of outcomes above the price) and SELL above $11.84 (35% above)
+
+the old bear case (activity down ~16% AND gains stop): 6.1% of outcomes, not the 20% I had
+a real bull case: CME volumes up the historical median (+11%), full trend and drift -> revenue $4,035m, adjusted EPS $1.70, value $12.81 (+9%)
+
+probability-weighted 2027: revenue $3,743m, adjusted EPS $1.57, comparable EPS $0.867 (Street $3,683m, $1.57)
+probability-weighted FMX value $1.29; the price is 12.1x probability-weighted comparable EPS ex FMX; each 1x is $0.87
+
+expected value $10.44; 12-month target (plus a year at 8.88% cost of equity, less $0.08 dividend) $11.29
+expected 12-month total return from $11.77: -3.4%
+rating rule (probability value exceeds the price: SELL below 35%, BUY above 65%): 35% -> HOLD
+
+sensitivity of the expected value ($10.36) to one input at a time
+  Share-gain weights                                 50/50/0 / 0/50/50    $9.31 to $11.41 (swing $2.11)
+  Peer multiple                                      10.0x / 12.4x        $9.36 to $11.35 (swing $1.98)
+  Stock pay 2027                                     $374m / $306m        $9.63 to $11.08 (swing $1.46)
+  Out-of-sample drift                                0% / 11.1%           $9.36 to $10.56 (swing $1.20)
+  Incremental margin on revenue above or below 2026  22% / 28%            $10.20 to $10.52 (swing $0.31)

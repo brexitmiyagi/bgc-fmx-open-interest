@@ -1,0 +1,10 @@
+2022: Cantor charged $84.9m, of which leased-employee pay $59.2m
+2023: Cantor charged $97.4m, of which leased-employee pay $64.7m (+9%)
+2024: Cantor charged $107.6m, of which leased-employee pay $75.1m (+16%)
+2025: Cantor charged $141.9m, of which leased-employee pay $103.6m (+38%)
+derived 4Q2024 $19.3m, 4Q2025 $24.6m (year less nine months)
+2024 quarters 1-3: $19.4m, $17.7m, $18.7m; nine months $55.8m
+2025 quarters 1-3: $28.1m, $24.9m, $26.0m; nine months $79.0m
+2026 quarters 1-3: $27.8m, $25.7m, $24.9m; nine months $78.4m
+the step: nine months 2025 vs 2024 +$23.2m, first visible in 1Q2025 ($28.1m vs $19.4m)
+nine months 2026 vs 2025: -0.8%, so the jump held but did not grow

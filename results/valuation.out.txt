@@ -1,0 +1,16 @@
+owner EPS $0.663, growth 3%
+cost of equity: price-implied 8.63%, CAPM 8.88% (10y 5.01% + beta 0.84 x ERP 4.62%)
+(not used: BGC's own 2020-2025 median implied rate is 6.71%, which would give $18.41)
+value at CAPM $11.61, on TP ICAP's 12.72x applied to GAAP-like EPS $0.598: $7.61; fair value (average of the two) $9.61
+12-month target: fair value carried a year at 8.88% less $0.08 dividends = $10.38
+rating lines: BUY under $7.79, SELL over $12.98; price $11.77 -> HOLD
+upside to target -11.8%
+
+FMX at the $667m partner valuation: BGC's 74.25% = $495m ($1.01/share); if partners earn the extra 10.3%: 63.95% = $426m ($0.87/share)
+price minus BGC's FMX stake at partner price: $10.76; P/owner earnings ex-FMX 16.2x
+
+sensitivity: fair value by growth and discount rate
+['2%', 10.4, 9.66, 8.45, 7.51]
+['3%', 12.41, 11.38, 9.75, 8.53]
+['4%', 15.32, 13.79, 11.49, 9.85]
+growth the price implies at CAPM: 3.07%

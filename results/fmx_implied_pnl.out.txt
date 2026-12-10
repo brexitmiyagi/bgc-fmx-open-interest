@@ -1,0 +1,22 @@
+leftover NCI before the partners joined (Q1 2024): -0.369m a quarter
+2024Q2: NCI ex Tower Bridge -1.153m -> implied FMX result -3.0m
+2024Q3: NCI ex Tower Bridge -1.534m -> implied FMX result -4.5m
+2024Q4: NCI ex Tower Bridge -2.904m -> implied FMX result -9.8m
+2025Q1: NCI ex Tower Bridge -2.235m -> implied FMX result -7.2m
+2025Q2: NCI ex Tower Bridge -2.430m -> implied FMX result -8.0m
+2025Q3: NCI ex Tower Bridge -2.420m -> implied FMX result -8.0m
+2025Q4: NCI ex Tower Bridge -4.138m -> implied FMX result -14.6m
+2026Q1: NCI ex Tower Bridge -1.784m -> implied FMX result -5.5m
+2026Q2: NCI ex Tower Bridge -4.250m -> implied FMX result -15.1m
+2026Q3: NCI ex Tower Bridge -2.181m -> implied FMX result -7.0m
+
+FY2025 implied FMX result: -37.9m
+9M 2026: -27.6m
+12 months to Q3 2026: -42.2m (central, 25.75%)
+  range: -30.2m if partners already own 36.05% ... -48.0m if all non-Tower-Bridge NCI is FMX
+Q2 2024 (from 23 Apr) to Q3 2026, cumulative: -82.9m; partners' share -21.3m
+BGC's 74.25% of the trailing loss: -31.4m pre-tax; after BGC's 11.1% adjusted tax rate -27.9m = -0.057 a share
+FMX revenue Q3 2026 (BGC release): $30.5m; implied FMX costs in Q3: about 37.5 m
+
+NCI equity: 13.073 (Dec 2023) + 171.667 contributed = 184.7; Sep 2026 167.858 -> change -16.9m
+income-statement path: partners' FMX share -21.3 + Tower Bridge +7.4 + leftover -3.7 = -17.6m (before distributions and OCI)

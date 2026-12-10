@@ -1,0 +1,12 @@
+CME revenue per rate contract $0.489; CME interest rate ADV Q3 15,121,000; FMX ADV Oct-Nov 128,977 (0.85% of CME)
+Q3 2026 run-rate loss ($7.0m x 4) $28.2m at CME's full price $0.489: 228,339 contracts a day = 1.8x today's FMX volume = 1.5% of CME's rates volume
+Q3 2026 run-rate loss ($7.0m x 4) $28.2m at half CME's price $0.245: 456,679 contracts a day = 3.5x today's FMX volume = 3.0% of CME's rates volume
+12-month implied loss $42.2m at CME's full price $0.489: 342,509 contracts a day = 2.7x today's FMX volume = 2.3% of CME's rates volume
+12-month implied loss $42.2m at half CME's price $0.245: 685,018 contracts a day = 5.3x today's FMX volume = 4.5% of CME's rates volume
+For reference: Eurex US peaked at about 5% (DOJ 2008); ELX hit 4% on one day (Jan 2011).
+SOFR traded, discretion: 14 of 18 FMX settlements identical to CME's, biggest gap 2 tick(s)
+SOFR traded, own: 16 of 25 FMX settlements identical to CME's, biggest gap 2 tick(s)
+SOFR untraded, discretion: 1 of 2 FMX settlements identical to CME's, biggest gap 1 tick(s)
+Treasury traded, discretion: 2 of 2 FMX settlements identical to CME's, biggest gap 0 tick(s)
+Treasury traded, own: 26 of 30 FMX settlements identical to CME's, biggest gap 1 tick(s)
+Treasury untraded, discretion: 26 of 28 FMX settlements identical to CME's, biggest gap 1 tick(s)

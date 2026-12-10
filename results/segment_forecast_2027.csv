@@ -1,0 +1,4 @@
+case,rates,ecs,fx,equities,credit,data_network_posttrade,calibration,total
+bull,910.8,1265.6,511.1,300.0,302.2,169.1,1.0926,3779.1
+base,851.4,1157.6,489.3,290.5,300.7,161.3,1.0926,3551.9
+bear,796.0,1059.6,468.5,281.2,299.2,153.9,1.0,3058.5

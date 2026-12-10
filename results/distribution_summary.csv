@@ -1,0 +1,15 @@
+metric,value
+expected_value,10.4747
+p10,7.0896
+median,10.3292
+p90,14.0292
+p_above_price,0.3561
+target_12m,11.3247
+real_bull_value,12.8517
+old_bear_joint_prob,0.0608
+exp_revenue_2027,3742.854
+exp_adj_eps_2027,1.5691
+exp_fmx,1.2906
+buy_below,9.007
+sell_above,11.8874
+rating,HOLD

@@ -1,0 +1,5 @@
+unvested RSUs 80.6m, of which 19.3m dividend-eligible (in the count) -> 61.3m outside it
+already expensed: 1 - $292.5m / $574.3m = 49%
+expected to vest: forfeitures at 1.9% a year over 3.34 years -> 93.7%
+shares already paid for but not counted: 61.3m x 49% x 93.7% = 28.2m
+share count for valuation 492.2m + 28.2m = 520.4m; value per share x 0.946 (-5.4%)

@@ -1,0 +1,41 @@
+1. 2025 vs 2024 growth by product: BGC (US$, reported) vs TP ICAP (constant currency, and reported in GBP)
+  Rates                          BGC +15.9%   TP ICAP +11.8% cc (+10.6% reported)   gap  +4.1%
+  FX & Money Markets             BGC +19.4%   TP ICAP  +2.2% cc (+0.9% reported)   gap +17.1%
+  Equities                       BGC +20.5%   TP ICAP +12.2% cc (+10.4% reported)   gap  +8.3%
+  Credit                         BGC  +2.9%   TP ICAP +15.2% cc (+10.3% reported)   gap -12.3%
+  Energy & Commodities           BGC +17.7%   TP ICAP  -1.8% cc (-2.6% reported)   gap +19.5%  (BGC ex OTC Global)
+  Parameta Solutions (external)  BGC  +9.4%   TP ICAP  +2.7% cc (+0.0% reported)   gap  +6.8%
+  BGC's growth is in dollars and includes some currency gain; its 2025 constant-currency rates aren't in my data, so read gaps under ~2 points as noise
+
+2. Front-office headcount and revenue
+  2022: front office 1,985, revenue $1,795m, revenue per head $904k
+  2023: front office 2,104, revenue $2,025m, revenue per head $963k
+  2024: front office 2,161, revenue $2,263m, revenue per head $1,047k
+  2025: front office 2,510, revenue $2,941m, revenue per head $1,172k
+  2022-2024: headcount +8.9%, revenue +26.0%; most of the growth came from more revenue per head, not more heads
+  2025: headcount +16.1% 'primarily due to the acquisition of OTC Global'; BGC says revenue per front-office employee rose 16.4% to $1.2m
+  TP ICAP: brokers 2,572 -> 2,667 (+3.7%); revenue per broker GBP 752k, +4% cc
+
+3. Recruiting spend against organic revenue gained
+  2023: net cash lent to brokers $77m; stock pay $349m (17.2% of revenue); organic revenue gain $230m
+  2024: net cash lent to brokers $20m; stock pay $365m (16.1% of revenue); organic revenue gain $237m
+  2025: net cash lent to brokers $154m; stock pay $327m (11.1% of revenue); organic revenue gain $337m
+  9M 2026: net cash lent $127m vs $144m a year earlier; organic revenue gain $297m
+  Organic growth here includes market volumes and existing brokers, and nothing in the filings ties revenue to the loans,
+  so I don't divide one by the other. The loans are a cost to watch: see loan_vintage.py for what the book will expense.
+
+4. Has it carried on in 2026? H1 2026 vs H1 2025, BGC constant currency (from its releases) vs TP ICAP constant currency
+  Rates                  BGC +15.9% (constant currency)   TP ICAP +10.0%   gap  +5.9%
+  FX & Money Markets     BGC +13.6% (constant currency)   TP ICAP  +2.0%   gap +11.6%
+  Equities               BGC +14.8% (constant currency)   TP ICAP +25.0%   gap -10.2%
+  Credit                 BGC  +3.3% (constant currency)   TP ICAP +12.0%   gap  -8.7%
+  Energy & Commodities   BGC +18.4% (reported, ex OTC Global (Q2 2026 OTC assumed $120m))   TP ICAP  +2.0%   gap +16.4%
+
+5. Does the 2025 headcount definition change explain the productivity jump?
+  2022: all staff 3,818, front office 1,985 (52.0% of staff); revenue per employee (all staff) $470k
+  2023: all staff 3,895, front office 2,104 (54.0% of staff); revenue per employee (all staff) $520k
+  2024: all staff 4,011, front office 2,161 (53.9% of staff); revenue per employee (all staff) $564k
+  2025: all staff 4,560, front office 2,510 (55.0% of staff); revenue per employee (all staff) $645k
+  revenue per employee, all staff: 2024 to 2025 +14.3%; 2022 to 2024 +20.0%
+  The total staff count doesn't depend on who is called front office, and the front-office share of staff rose in 2025.
+  If technology staff had been moved out of the count, that share would have fallen. So the wording changed; the productivity gain is real.

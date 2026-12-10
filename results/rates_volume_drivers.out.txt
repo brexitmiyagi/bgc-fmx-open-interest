@@ -1,0 +1,16 @@
+23 quarters, 1Q2021 to 3Q2026
+  corr(CME rates ADV, 2y yield daily swing (bp)) = +0.24
+  corr(CME rates ADV, 10y yield daily swing (bp)) = -0.09
+  corr(CME rates ADV, leveraged funds' Treasury futures shorts) = +0.76
+  corr(CME rates ADV, marketable Treasury debt ($bn)) = +0.82
+2022: CME rates ADV 10,826k, 10y swing 7.7bp, 2y swing 7.9bp, lev shorts 3,320k, marketable debt $23,558bn
+2025: CME rates ADV 14,222k, 10y swing 4.8bp, 2y swing 5.2bp, lev shorts 10,351k, marketable debt $29,308bn
+2026 Q1-Q3: CME rates ADV 16,109k, 10y swing 4.4bp, 2y swing 4.9bp, lev shorts 9,535k, marketable debt $31,256bn
+leveraged funds' Treasury futures shorts: peak 4Q2025 11,072k; 3Q2026 8,927k
+2022: CME rates ADV per $1tn of marketable debt 460k
+2023: CME rates ADV per $1tn of marketable debt 495k
+2024: CME rates ADV per $1tn of marketable debt 499k
+2025: CME rates ADV per $1tn of marketable debt 486k
+2026 Q1-Q3: CME rates ADV per $1tn of marketable debt 516k
+marketable debt 2026-11-30 $32,498bn, up 7.6% in 12 months; a year on at that pace $34,973bn
+2027 CME rates ADV if the ratio returns to 2025's: 17,011k; at 2023's ratio 17,305k; vs 2026 Q1-Q3 16,109k and the 2023-25 average 13,485k used in my bear case

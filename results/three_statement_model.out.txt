@@ -1,0 +1,25 @@
+2025: adjusted pre-tax $650.3m - equity-based comp $329.6m - acquired amortization $35.5m - other excluded items $71.5m = GAAP pre-tax $213.7m
+  (other excluded items in 2025 included the $41.8m loan-forgiveness one-off and Charity Day)
+assumptions a year: equity comp $340m, acquired amortization $39m, other excluded $45.4m, GAAP tax rate 31.4% (2025), other D&A $67.8m, net lending $161m, capex $98m, award redemptions $151m, buybacks $315m, dividends $39m
+30 Sep 2026: cash $822m, employee loans $506m, total assets $5,756m; debt $1,775m, equity incl. NCI $1,256m; balance check -0.0
+31 Dec 2026E: cash $828m, employee loans $523m, total assets $5,777m; debt $1,775m, equity incl. NCI $1,277m; balance check -0.0
+31 Dec 2027E: cash $909m, employee loans $590m, total assets $5,916m; debt $1,775m, equity incl. NCI $1,416m; balance check -0.0
+
+history vs projection, $m
+  revenue                      2025.4    2262.8    2941.5    2633.6
+  gaap_pretax                    57.7     173.1     213.7     312.4
+  consolidated_net_income        38.8     123.2     146.5     222.3
+  cfo                           405.2     315.4     394.4     421.6
+  buybacks                      114.6     262.2     281.5     236.1
+  equity_award_redemptions      117.9     138.9     109.2     113.5
+  dividends                      17.4      34.2      39.0      28.9
+  Q4 2026E: revenue $856m, adjusted pre-tax $197m, GAAP pre-tax $91m, net income $62m, cash from operations before working capital $156m, free cash flow $132m; dividends $10m + buybacks $79m + award redemptions $38m; cash change $+6m
+  2027E: revenue $3,743m, adjusted pre-tax $867m, GAAP pre-tax $443m, net income $304m, cash from operations before working capital $684m, free cash flow $586m; dividends $39m + buybacks $315m + award redemptions $151m; cash change $+81m
+
+9M 2026: buybacks $236.1m + equity-award redemptions $113.5m = $349.6m, 8.0% of market value a year; fully diluted shares 490.4m (Q4 2025) -> 492.2m (Q3 2026)
+leverage: debt $1,775m = 2.0x 2027E adjusted pre-tax; 2025 interest paid $109.4m
+  Revolving credit agreement (SOFR + margin; $700m facility; $240.0m drawn at 30 Sep 2026): $237.7m, matures 2030-05-15
+  8.000% Senior Notes (BGC Group + BGC Partners): $347.6m, matures 2028-05-25
+  6.600% Senior Notes: $496.5m, matures 2029-06-10
+  6.150% Senior Notes: $693.8m, matures 2030-04-02
+  the revolver was extended on 15 May 2026 to 15 May 2030; the first bond maturity is the 8% notes in May 2028

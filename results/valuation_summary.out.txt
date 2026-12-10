@@ -1,0 +1,5 @@
+value per share: expected $10.44 (-11.3%), median $10.30, 10th-90th percentile $7.08-$13.97
+probability value exceeds $11.77: 35% -> HOLD (SELL below 35%, BUY above 65%)
+12-month target (expected value + a year's cost of equity - dividend): $11.29
+across the acquired-revenue assumptions: probability 32%-40%, ratings HOLD, SELL
+the label is not robust to that assumption: it sits on the HOLD/SELL line

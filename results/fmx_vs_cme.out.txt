@@ -1,0 +1,25 @@
+FMX Treasury futures open interest, 8 Dec 2026: 7,414
+CME Treasury futures open interest, 1 Dec 2026 (COT): 23,718,513
+FMX share of Treasury futures OI: 0.031%
+FMX SOFR OI 8 Dec: 218,164  CME SOFR-3M OI 1 Dec: 13,478,874  FMX share: 1.59%
+
+September: FMX Treasury futures ADV 62,283 vs CME Treasury futures ADV 7,700,000
+FMX share of Treasury futures volume, Sep: 0.80%
+FMX Treasury OI 30 Sep: 9,075  CME Treasury OI 29 Sep (COT): 23,962,844
+Daily turnover of open interest, Sep: FMX 6.9x  CME 0.32x
+FMX share of OI, end Sep: 0.038%
+
+FMX Treasury futures ADV Oct-Nov: 73,691
+FMX Treasury volume / OI on 8 Dec: 75,719 traded vs 7,414 held
+2026-03-31: FMX total OI 142,739 (Treasury 13, SOFR 142,726)
+2026-06-30: FMX total OI 140,079 (Treasury 4,314, SOFR 135,765)
+2026-09-30: FMX total OI 166,951 (Treasury 9,075, SOFR 157,876)
+2026-11-30: FMX total OI 189,346 (Treasury 7,409, SOFR 181,937)
+2026-12-08: FMX total OI 225,578 (Treasury 7,414, SOFR 218,164)
+
+wrote results/volume_vs_oi_share.csv
+['measure', 'fmx_share_pct']
+['Treasury futures, volume (Sep 2026)', '0.802']
+['Treasury futures, open interest (8 Dec vs 1 Dec)', '0.031']
+['SOFR futures, volume (Q3 2026)', '1.079']
+['SOFR futures, open interest (8 Dec vs 1 Dec)', '1.593']

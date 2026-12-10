@@ -1,0 +1,5 @@
+price / revenue paid for the energy deals -> share-gain weights, expected value, P(value > price), rating
+  0.7x (revenue = 1.43 x price)        34%/34%/31%  $10.33  32%  SELL
+  1.0x (used)                          34%/31%/34%  $10.44  35%  HOLD
+  1.5x (revenue = 0.67 x price)        26%/35%/39%  $10.84  40%  HOLD
+  no adjustment (energy as reported)   26%/35%/39%  $10.84  40%  HOLD
