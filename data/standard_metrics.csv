@@ -1,0 +1,11 @@
+company,period,revenue_m,fcf_m,sbc_m,diluted_shares_m,source
+BGC,2023,2025.4,345.3,355.4,503.8,"CFO less capex (bgc_statements.csv); equity-based compensation and allocations (10-K); fully diluted weighted-average shares for adjusted earnings (releases)"
+BGC,2024,2262.8,243.4,369.1,495.2,same
+BGC,2025,2941.5,328.4,329.6,496.5,same
+BGC,9M2026,2633.6,348.2,232.2,,"Q3 2026 10-Q; diluted average 492.2m in Q3 2026"
+TP ICAP,2023,2191,252,17,794.2,"FY2023 results: revenue 2,191; FCF 281 less lease 29; share-based payment charge 17 (FY2024 ARA cash-flow note, prior-year column); diluted weighted average 794.2"
+TP ICAP,2024,2253,319,33,785.7,FY2025 results RNS and FY2024 ARA
+TP ICAP,2025,2353,144,49,767.7,FY2025 results RNS; H1 2026 report (diluted 767.7m full year)
+Tradition,2023,982.385,119.9,4.729,7.704273,"CFT 2024 annual report: CFO less capex and leases plus dividends received from associates; share-based payment cost; diluted shares"
+Tradition,2024,1051.598,103.1,1.765,8.026620,CFT 2024/2025 annual reports
+Tradition,2025,1115.768,100.1,2.041,8.022505,CFT 2025 annual report

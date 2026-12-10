@@ -1,0 +1,21 @@
+line,FY2023,FY2024,FY2025,9M2025,9M2026,source
+revenue,2025.4,2262.8,2941.5,2185.1,2633.6,XBRL Revenues (10-K / Q3 2026 10-Q)
+gaap_pretax,57.7,173.1,213.7,188.7,312.4,XBRL pre-tax income; 9M = ProfitLoss + IncomeTaxExpenseBenefit
+income_tax,18.9,49.9,67.2,53.0,90.1,XBRL IncomeTaxExpenseBenefit
+consolidated_net_income,38.8,123.2,146.5,135.7,222.3,XBRL ProfitLoss
+net_income_to_bgc,36.3,127.0,155.0,140.6,227.9,XBRL NetIncomeLoss
+dep_and_amortization,80.4,81.4,103.3,,,FY2025 10-K cash flow statement
+acquired_intangible_amortization,16.0,19.6,35.5,,,XBRL AmortizationOfIntangibleAssets
+employee_loan_amortization,51.3,59.4,140.3,61.1,67.9,FY2025 10-K cash flow; Q3 2026 10-Q
+equity_based_comp,355.4,369.1,329.6,233.7,232.2,FY2025 10-K cash flow; quarterly releases
+cfo,405.2,315.4,394.4,213.9,421.6,XBRL NetCashProvidedByUsedInOperatingActivities
+net_cash_lent_to_employees,77.5,20.1,153.8,143.8,126.8,FY2025 10-K cash flow; Q3 2026 10-Q
+capex_fixed_assets,14.9,29.6,21.5,16.2,43.6,XBRL PaymentsToAcquirePropertyPlantAndEquipment
+capex_software,45.0,42.4,44.5,32.1,29.8,XBRL PaymentsForSoftware
+acquisitions,39.8,64.2,280.7,279.1,0.0,XBRL PaymentsToAcquireBusinessesNetOfCashAcquired
+buybacks,114.6,262.2,281.5,213.5,236.1,XBRL PaymentsForRepurchaseOfCommonStock
+equity_award_redemptions,117.9,138.9,109.2,85.4,113.5,"10-K line 'Redemption and repurchase of equity awards' (XBRL PaymentsForRepurchaseOfRedeemableNoncontrollingInterest; 9M2026 tagged PaymentsRelatedToTaxWithholdingForShareBasedCompensation)"
+dividends,17.4,34.2,39.0,29.3,28.9,XBRL PaymentsOfDividendsCommonStock
+interest_paid,80.7,88.4,109.4,,,FY2025 10-K supplemental cash flow
+cash_taxes_paid,70.7,103.5,148.1,112.1,111.3,"XBRL IncomeTaxesPaid; 10-Q supplemental cash information"
+loan_one_off_excluded,0,0,41.8,0,0,"one-off loan forgiveness BGC left out of adjusted earnings (Q4 2025)"

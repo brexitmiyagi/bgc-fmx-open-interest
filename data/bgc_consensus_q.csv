@@ -1,0 +1,19 @@
+quarter,rev_consensus_m,rev_actual_m,eps_consensus,eps_actual,source
+3Q2023,472.9,482.694,0.18,0.19,Seeking Alpha estimates API (S&P Global; 2 analysts recently)
+4Q2023,495.4,516.76,0.20,0.21,Seeking Alpha estimates API
+1Q2024,585.0,578.614,0.25,0.25,Seeking Alpha estimates API
+2Q2024,545.0,550.761,0.23,0.23,Seeking Alpha estimates API
+3Q2024,543.0,561.111,0.23,0.26,Seeking Alpha estimates API
+4Q2024,570.0,572.332,0.25,0.25,Seeking Alpha estimates API
+1Q2025,633.01622,664.24,0.285,0.29,Seeking Alpha estimates API
+2Q2025,768.67786,784.004,0.31,0.31,Seeking Alpha estimates API
+3Q2025,736.2,736.849,0.28,0.29,Seeking Alpha estimates API
+4Q2025,750.8716,756.367,0.29,0.31,Seeking Alpha estimates API
+1Q2026,923.3556,955.481,0.405,0.41,Seeking Alpha estimates API
+2Q2026,812.76603,845.545,0.335,0.35,Seeking Alpha estimates API
+3Q2026,824.82757,832.559,0.335,0.34,Seeking Alpha estimates API
+4Q2026,846.62391,,0.345,,Seeking Alpha estimates API pulled 10 Dec 2026
+1Q2027,926.79825,,0.39,,Seeking Alpha estimates API pulled 10 Dec 2026
+2Q2027,918.37575,,0.39,,Seeking Alpha estimates API pulled 10 Dec 2026
+3Q2027,910.56956,,0.385,,Seeking Alpha estimates API pulled 10 Dec 2026
+4Q2027,937.9,,0.40,,Seeking Alpha estimates API pulled 10 Dec 2026

@@ -1,0 +1,32 @@
+name,value,source
+rev_9m_2026_m,2633.6,"Q1-Q3 2026 releases (955.5 + 845.5 + 832.6)"
+pretax_ae_9m_2026_m,612.5,"Q1-Q3 2026 releases (232.1 + 192.9 + 187.5)"
+posttax_ae_9m_2026_m,538.0,"Q1-Q3 2026 releases (201.1 + 171.0 + 165.9)"
+q4_2026_rev_guide_low_m,805,Q3 2026 release outlook
+q4_2026_rev_guide_high_m,865,Q3 2026 release outlook
+q4_2026_pretax_ae_guide_low_m,178,Q3 2026 release outlook
+q4_2026_pretax_ae_guide_high_m,196,Q3 2026 release outlook
+ae_tax_rate,0.111,"implied by trailing four quarters adjusted pre- and post-tax earnings (773.8 / 687.6)"
+fmx_rev_q3_2026_m,30.5,Q3 2026 release ('FMX revenues increased by more than 35 percent to $30.5 million')
+fmx_ae_loss_m,-18,"FMX Investor Day 13 Oct 2026, COO & co-CEO Sean Windeatt: loss 'gone down from $29 million back in 2023 to $18 million', pre-tax AE basis"
+consensus_eps_2026,1.435,"Seeking Alpha consensus, 2 analysts, 10 Dec 2026"
+consensus_eps_2027,1.57,"Seeking Alpha consensus, 2 analysts, 10 Dec 2026"
+consensus_rev_2026_m,3480.2,Seeking Alpha consensus
+consensus_rev_2027_m,3683.3,Seeking Alpha consensus
+shares_m,492.213,fully diluted shares for adjusted earnings Q3 2026
+stock_pay_2027_m,340,"my assumption: middle of 2023-TTM range ($325m-$365m)"
+charity_m,14.5,Q3 2026 release
+statutory_tax,0.25,"UK main rate 25%; US federal 21% plus state; used for items AE tax doesn't already deduct"
+restructuring_avg_m,23.7,"2020-2025 other comp charges average ($30.9m) less loan forgiveness average ($7.2m)"
+loan_forgiveness_avg_m,7.2,"2020-2025 loan forgiveness outside the Insurance sale: $1.6m (2022) + $41.8m (Q4 2025), over six years"
+net_debt_m,953.2,"Q3 2026 10-Q: notes payable and other borrowings $1,775.2m less cash $822.1m"
+tw_mktcap_m,26724,Seeking Alpha 10 Dec 2026
+tw_rev_2026e_m,2362.4,Seeking Alpha consensus
+fmx_bgc_stake,0.7425,BGC 10-Q
+fmx_bgc_stake_after_volume_equity,0.6395,BGC 10-Q (partners earn the extra 10.3%)
+fmx_partner_cash_m,171.7,BGC Q2 2024 release / 10-Q (partners paid $171.7m for 25.75% plus up to 10.3% more for volume targets)
+fmx_partner_max_stake,0.3605,25.75% + 10.3%
+cantor_services_charged_2025_m,141.9,FY2025 10-K related party note (charged by Cantor for services; $103.6m of it leased-employee comp)
+cantor_services_revenue_2025_m,18.7,FY2025 10-K (BGC's fees from Cantor)
+cantor_collateral_charge_2025_m,4.0,FY2025 10-K (clearing capital agreement)
+other_revenue_q_avg_m,28.8,"2026 Q1-Q3 total revenue less brokerage and data revenue (25.2, 37.4, 23.7)"

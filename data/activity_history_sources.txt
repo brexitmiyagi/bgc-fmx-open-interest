@@ -1,0 +1,6 @@
+CME average daily volume (thousands of contracts) by product, as reported in CME Group 10-K selected data:
+2005-2009 10-K filed 2010-02-26 (accession 0001193125-10-043180, d10k.htm); 2010-2014 10-K filed 2015-02-26 (0001156375-15-000014);
+2015-2019 10-K for 2019; 2020 10-K (0001156375-21-000020); 2021-2022 10-K for 2022; 2023, 2024, 2025 10-Ks. EDGAR CIK 1156375.
+Later 10-Ks can restate earlier years; each year uses the latest 10-K that shows it.
+2008 energy is the first year after the NYMEX merger (August 2008) and may not be a full year on the same basis.
+VIX and OVX: calendar-year averages of daily closes, FRED series VIXCLS and OVXCLS (fredgraph.csv, retrieved 10 Dec 2026).

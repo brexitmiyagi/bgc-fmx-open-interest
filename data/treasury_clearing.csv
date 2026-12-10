@@ -1,0 +1,9 @@
+item,value,source
+Rule adopted,"13 Dec 2023, Release 34-99149",https://www.sec.gov/files/rules/final/2023/34-99149.pdf
+Cash Treasury compliance date,31 Dec 2026 (extended one year from 31 Dec 2025),"SEC, Federal Register 4 Mar 2025 (2025-03351); SEC Treasury clearing implementation page, reviewed 2 Dec 2026"
+Repo compliance date,30 Jun 2027 (extended one year from 30 Jun 2026),same
+IDB-style trades in scope,"definition (ii): purchases and sales where a direct participant brings together multiple buyers and sellers using a trading facility and is counterparty to both",Release 34-99149 p.34
+Cleared share before the rule,"13% of cash Treasury volume centrally cleared in H1 2017, a further 19% 'hybrid' cleared via IDB platforms",Release 34-99149 p.11 citing TMPG (2019)
+FICC trade submission requirement,approved 25 Nov 2026,SEC Treasury clearing implementation page
+CME Securities Clearing cross-margin rule,approved 27 Nov 2026,SEC Treasury clearing implementation page
+BGC's own view,"FY2025 10-K: effect 'whether positive or negative' on BGC 'is unknown at this time'",BGC FY2025 10-K regulation section

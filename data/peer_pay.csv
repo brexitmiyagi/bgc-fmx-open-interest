@@ -1,0 +1,9 @@
+company,period,currency,revenue_m,total_pay_m,cash_tax_m,source
+BGC,2024,USD,2262.8,1492.8,103.5,"FY2025 10-K XBRL: Revenues; CostDirectLabor (compensation and employee benefits) 1,123.7 + equity-based compensation and allocations 369.1; IncomeTaxesPaid"
+BGC,2025,USD,2941.5,1985.6,148.1,"FY2025 10-K XBRL: Revenues; CostDirectLabor 1,656.0 + equity-based compensation and allocations 329.6; IncomeTaxesPaid"
+BGC,9M2026,USD,2633.6,1675.5,111.3,"Q3 2026 10-Q: total compensation and employee benefits incl. equity-based comp; supplemental cash taxes"
+TP ICAP,2024,GBP,2253,1404,52,"FY2025 results RNS (prior-year column) and FY2024 ARA: revenue; employment, compensation and benefits; periodic tax paid"
+TP ICAP,2025,GBP,2353,1485,47,"FY2025 results RNS and FY2025 ARA (cross-checked); H1 2026 report full-year column"
+TP ICAP,H12026,GBP,1292,821,16,"H1 2026 interim report: total revenue; employment, compensation and benefits; income taxes paid"
+Tradition,2024,CHF,1051.598,748.648,27.933,"CFT 2024 and 2025 annual reports: revenue (IFRS, excludes joint ventures); staff costs; income tax paid"
+Tradition,2025,CHF,1115.768,771.217,36.605,CFT 2025 annual report

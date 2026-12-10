@@ -1,0 +1,7 @@
+period,start,end,files_with_volume,us_trading_days,ust_total_volume,sofr_total_volume,bgc_reported_adv,bgc_reported_text
+2026Q1,2026-01-01,2026-03-31,63,61,77,2393326,39000,"SOFR ADV climbed to more than 39,000 contracts"
+2026Q2,2026-04-01,2026-06-30,65,62,951162,2387362,54000,"second quarter ADV of approximately 54,000 contracts"
+2026Q3,2026-07-01,2026-09-30,66,64,2480945,2660327,80000,"ADV of more than 80,000 contracts"
+2026-09,2026-09-01,2026-09-30,22,21,1307945,1034106,112000,"an average of 112,000 contracts per day in September"
+2026-10to11,2026-10-01,2026-11-30,43,42,3095009,2322039,,
+2026-12mtd,2026-12-01,2026-12-08,6,6,404055,427404,,

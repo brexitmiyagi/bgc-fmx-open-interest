@@ -1,0 +1,9 @@
+item,value,source
+unvested_rsus_m,80.612,"Q3 2026 10-Q compensation note: RSU balance at 30 Sep 2026 80,612 thousand"
+grant_date_fair_value_m,574.290,"same table: fair value amount $574,290 thousand ($7.12 a unit)"
+unrecognised_rsu_expense_m,292.5,"Q3 2026 10-Q: $292.5m of unrecognised compensation expense on unvested RSUs, weighted-average 3.34 years"
+dividend_eligible_rsus_m,19.3,"Q3 2026 10-Q: 19.3m RSUs eligible for dividends (participating)"
+participating_rsus_in_count_m,15.7,"Q3 2026 10-Q EPS note (anti-dilutive participating RSUs, in the adjusted EPS share count)"
+not_yet_earned_outside_count_m,63.5,"Q3 2026 10-Q EPS note: contingent shares, non-participating RSUs and restricted stock excluded"
+adjusted_eps_share_count_m,492.213,"Q3 2026 release: fully diluted shares for adjusted earnings"
+weighted_average_vesting_years,3.34,"Q3 2026 10-Q: unrecognised RSU expense recognised over a weighted-average 3.34 years"

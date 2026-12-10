@@ -1,0 +1,20 @@
+name,value,source
+bgc_price,11.77,Nasdaq close 2026-12-09 (Yahoo chart API agrees)
+ust10y,5.01,US Treasury par yield curve 2026-12-08
+beta,0.837209,Seeking Alpha beta24
+erp,4.62,Damodaran implied ERP Dec 1 2026 (trailing 12m adjusted payout)
+growth,3.0,my assumption (long-run nominal)
+charity_day_m,14.5,BGC Q3 2026 press release footnote 5 (annual Sept 11 Charity Day)
+fmx_post_money_m,666.7,BGC 10-Q Q3 2026 glossary
+fmx_partner_stake_pct,25.75,BGC 10-Q Q3 2026
+fmx_partner_volume_stake_pct,10.3,BGC 10-Q Q3 2026
+dividend_annual,0.08,BGC $0.02 quarterly
+cme_ir_revenue_q3_m,473.6,CME 10-Q Q3 2026
+cme_ir_adv_q3_k,15121,CME 10-Q Q3 2026
+q3_2026_trading_days,64,count of US trading days Jul-Sep 2026
+cme_treasury_fut_adv_sep26_m,7.7,CME Rates Recap Oct 2026
+cme_sofr_fut_adv_q3_k,3812,CME 10-Q Q3 2026 (2912 + 900)
+peer_pe_tp_icap,12.72,Seeking Alpha GAAP P/E (TTM) for TP ICAP (TCAPF) 9 Dec 2026
+cme_ir_revenue_q3_2025_m,417.2,CME 10-Q Q3 2026 (prior-year column)
+cme_ir_adv_q3_2025_k,13378,CME 10-Q Q3 2026 (prior-year column)
+q3_2025_trading_days,64,count of US trading days Jul-Sep 2025

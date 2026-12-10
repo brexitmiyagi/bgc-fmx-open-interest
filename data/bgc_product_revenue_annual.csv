@@ -1,0 +1,16 @@
+year,rates,fx,credit,energy,equities,equities_basis,source
+2011,578.5,218.4,315.0,,214.5,equities and other asset classes,BGC FY2013 10-K brokerage revenue by product
+2012,532.4,208.0,284.6,,156.1,equities and other asset classes,BGC FY2013 10-K
+2013,491.7,212.1,244.5,,150.7,equities and other asset classes,BGC FY2013 10-K (eSpeed sold June 2013)
+2014,412.2,224.9,215.6,55.8,110.4,equities and other asset classes,BGC FY2016 10-K
+2015,471.2,324.8,271.6,196.2,172.3,equities and other asset classes,BGC FY2016 10-K (GFI acquired 2015)
+2016,468.8,303.3,291.8,222.9,175.0,equities and other asset classes,BGC FY2016 10-K
+2017,510.9,324.4,284.6,204.0,328.4,"equities, insurance and other",BGC FY2019 10-K (after Newmark spin; basis change)
+2018,549.8,396.3,292.2,228.2,358.1,"equities, insurance and other",BGC FY2019 10-K
+2019,594.9,370.3,306.7,286.6,409.2,"equities, insurance and other",BGC FY2019 10-K
+2020,544.1,315.3,329.9,292.6,254.7,equities,BGC FY2022 10-K (insurance shown separately)
+2021,558.5,301.3,287.6,296.5,247.7,equities,BGC FY2022 10-K
+2022,549.5,299.7,271.4,291.7,234.5,equities,BGC FY2022 10-K
+2023,610.4,314.7,284.6,386.2,236.6,equities,BGC quarterly releases (bgc_segments_q.csv)
+2024,685.0,358.6,287.4,483.2,223.9,equities,BGC quarterly releases
+2025,794.2,428.0,295.6,568.9,269.9,equities,BGC quarterly releases; energy ex OTC Global ($341.7m)

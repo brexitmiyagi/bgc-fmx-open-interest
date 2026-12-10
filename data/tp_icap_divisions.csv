@@ -1,0 +1,7 @@
+line,fy2025_gbp_m,fy2024_reported_gbp_m,fy2024_constant_ccy_gbp_m,bgc_segment,source
+Rates,635,574,568,rates,TP ICAP FY2025 preliminary results p14 (Global Broking)
+FX & Money Markets,321,318,314,fx,p14
+Equities,266,241,237,equities,p14
+Credit,129,117,112,credit,p14
+Energy & Commodities,449,461,457,ecs,p14 (gross of 3 inter-division)
+Parameta Solutions (external),191,191,186,data_network_posttrade,p20-21

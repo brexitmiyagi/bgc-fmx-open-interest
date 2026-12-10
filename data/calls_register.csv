@@ -1,0 +1,8 @@
+registered,subject,metric,my_forecast,street,threshold,resolves,actual,result
+2026-12-10,BGC Q4 2026,adjusted EPS,0.36,0.345,"call is right if adjusted EPS >= $0.36",mid-Feb 2027 (Q4 2025 was reported 12 Feb 2026),,
+2026-12-10,BGC Q4 2026,revenue ($m),856,846.6,"inside my +/- $79m band (777-935)",mid-Feb 2027,,
+2026-12-10,BGC Q1 2027,revenue guidance midpoint ($m),939,926.8,"below 900 moves me toward SELL; above 960 toward BUY",mid-Feb 2027 (with Q4 results),,
+2026-12-10,BGC Q4 2026,ex-currency beat vs segment model,,,"below 5% fades the drift; above 10% keeps it",mid-Feb 2027,,
+2026-12-10,TP ICAP FY2026,BGC lines ahead of TP ICAP (of 5),,,"3 or more behind moves me toward SELL",~11 Mar 2027,,
+2026-12-10,TP ICAP vs BGC,12-month total return in USD (TP ICAP minus BGC),TP ICAP ahead,,"call is right if TP ICAP's total return beats BGC's over 12 months from publication; entry TP ICAP 333.0p, BGC $11.77 (refresh at publication)",12 months after publication,,
+2026-12-10,BGC FY2026 10-K,total claims (shares + unvested awards) vs 547.0m at end-2025,flat or higher,,"confirms the pair if claims are 547m or more with grants near 5%; grants near 3% with claims falling closes it",early Mar 2027,,

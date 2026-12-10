@@ -1,0 +1,4 @@
+period,cfo_m,capex_fixed_m,capex_software_m,source
+9M2024,63.5,23.3,31.4,Q3 2024 10-Q cash flow statement
+9M2025,213.9,16.2,32.1,Q3 2025 10-Q (bgc_statements.csv)
+9M2026,421.6,43.6,29.8,Q3 2026 10-Q (bgc_statements.csv)

@@ -1,0 +1,19 @@
+quarter,segment,reported_change_pct,constant_currency_change_pct,prior_year_revenue_m,source
+1Q2026,ecs,120.1,117.2,149.9,BGC 1Q2026 release constant-currency table
+1Q2026,rates,27.5,21.4,200.9,BGC 1Q2026 release
+1Q2026,fx,19.1,18.0,110.0,BGC 1Q2026 release
+1Q2026,credit,8.2,2.5,86.9,BGC 1Q2026 release
+1Q2026,equities,34.3,29.1,62.9,BGC 1Q2026 release
+1Q2026,data_network_posttrade,6.1,6.0,32.5,BGC 1Q2026 release
+2Q2026,ecs,5.3,5.2,261.6,BGC 2Q2026 release
+2Q2026,rates,10.6,10.3,200.6,BGC 2Q2026 release
+2Q2026,fx,9.4,9.1,108.5,BGC 2Q2026 release
+2Q2026,credit,5.4,4.2,75.3,BGC 2Q2026 release
+2Q2026,equities,2.8,2.6,73.9,BGC 2Q2026 release
+2Q2026,data_network_posttrade,3.4,3.4,35.5,BGC 2Q2026 release
+3Q2026,ecs,18.8,18.9,241.6,BGC 3Q2026 release
+3Q2026,rates,12.4,12.6,195.3,BGC 3Q2026 release
+3Q2026,fx,13.9,13.5,106.7,BGC 3Q2026 release
+3Q2026,credit,-2.5,-2.2,69.1,BGC 3Q2026 release
+3Q2026,equities,28.0,28.8,60.4,BGC 3Q2026 release
+3Q2026,data_network_posttrade,5.1,5.1,34.3,BGC 3Q2026 release

@@ -1,0 +1,5 @@
+item,value_m,source
+payments_for_tax_obligations,113.45,Q3 2026 10-Q cash flow statement ('Payments for tax obligations related to equity awards')
+rsu_shares_withheld_for_tax,41.9,"Q3 2026 10-Q compensation note: 'For the RSUs vested during the nine months ended September 30, 2026 ... the Company withheld shares of BGC Class A common stock valued at $41.9 million'"
+rsu_tax_accounts_vested,8.4,Q3 2026 10-Q compensation note: RSU Tax Accounts vested to pay taxes due at the time of related RSU vestings
+contingent_claims_increase_m_shares,1.8,"share_count_bridge.csv: awards not yet earned +4.4m vs non-participating RSUs +2.6m (80.6-19.3 vs 77.6-15.3), remainder contingent/other"

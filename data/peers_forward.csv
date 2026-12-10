@@ -1,0 +1,7 @@
+company,group,price,price_ccy,price_date,eps_2026e,eps_2027e,eps_ccy,basis_factor,source
+TP ICAP,interdealer,333.0,GBp,2026-12-10,35.8,38.3,GBp,0.874,"Company-compiled consensus (7 analysts) as at 3 Nov 2026, adjusted basic EPS (tpicap.com consensus_031126.pdf); basis_factor = FY2025 (reported earnings + after-tax acquired amortization) / adjusted earnings = (186 + 0.75*40)/247"
+Compagnie Financiere Tradition,interdealer,244.5,CHF,2026-12-10,17.47,19.72,CHF,1.0,"stockanalysis.com (S&P Global, 3 analysts), page retrieved 26 Nov 2026; reported EPS, no adjustment"
+Tradeweb,us_bracket,129.29,USD,2026-12-09,4.101,4.723,USD,,Seeking Alpha consensus normalized EPS (15 analysts)
+MarketAxess,us_bracket,165.99,USD,2026-12-09,7.848,8.660,USD,,Seeking Alpha consensus normalized EPS
+Virtu Financial,us_bracket,62.59,USD,2026-12-09,7.582,7.389,USD,,Seeking Alpha consensus normalized EPS
+Marex Group,us_bracket,67.84,USD,2026-12-09,6.267,7.214,USD,,Seeking Alpha consensus normalized EPS

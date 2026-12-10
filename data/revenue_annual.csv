@@ -1,0 +1,10 @@
+year,revenue_m,source
+2018,1937.810,SEC XBRL us-gaap:Revenues (latest 10-K that reports the year)
+2019,2104.606,same
+2020,2056.761,same
+2021,2015.364,same
+2022,1795.302,same
+2023,2025.401,same
+2024,2262.818,same
+2025,2941.460,same
+TTM Q3 2026,3390.0,sum of Q4 2025 to Q3 2026 earnings releases

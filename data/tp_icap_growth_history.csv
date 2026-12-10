@@ -1,0 +1,6 @@
+period,rates,fx,credit,equities,energy,basis,source
+2022,7,9,8,7,-2,constant currency,"TP ICAP Preliminary Results 2022 PDF (14 Mar 2023), Global Broking and E&C tables, checked verbatim"
+2023,-0.2,3.3,-3.2,-3.7,17.9,"constant currency (TP ICAP shows 2022 restated constant currency equal to reported for these lines; E&C 455 vs 386)","TP ICAP FY2023 Results PDF (12 Mar 2024), By Business Division table, checked verbatim"
+2024,4,4,-1,3,2,constant currency,"TP ICAP FY2024 CFO Review PDF, By business division table, checked verbatim"
+2025,11.8,2.2,15.2,12.2,-1.8,constant currency,TP ICAP FY2025 results (tp_icap_divisions.csv)
+H1 2026,10.0,2.0,12.0,25.0,2.0,constant currency,TP ICAP H1 2026 results (tp_icap_h1.csv)

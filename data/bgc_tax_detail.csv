@@ -1,0 +1,10 @@
+line,FY2023,FY2024,FY2025,source
+current_tax,79.490,119.669,82.247,XBRL CurrentIncomeTaxExpenseBenefit (FY2025 10-K)
+current_foreign,54.787,95.149,79.309,XBRL CurrentForeignTaxExpenseBenefit
+deferred_tax,-60.556,-69.754,-15.039,XBRL DeferredIncomeTaxExpenseBenefit
+gaap_tax,18.934,49.915,67.208,XBRL IncomeTaxExpenseBenefit
+cash_tax_paid,70.718,103.524,148.137,XBRL IncomeTaxesPaid
+pretax_domestic,-383.9,-143.2,-476.4,XBRL IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic
+pretax_foreign,441.6,316.3,690.1,XBRL IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign
+dta_employee_comp,,114.680,123.191,XBRL DeferredTaxAssetsTaxDeferredExpenseCompensationAndBenefitsEmployeeCompensation
+dta_loss_carryforwards,,58.084,89.452,XBRL DeferredTaxAssetsOperatingLossCarryforwards

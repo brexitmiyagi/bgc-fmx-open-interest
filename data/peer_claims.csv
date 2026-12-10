@@ -1,0 +1,12 @@
+company,period_end,shares_outstanding_m,unvested_awards_m,source
+BGC,2023-12-31,512.2,63.3,"results/share_count_bridge.csv (Class A + Class B + participating RSUs; awards = contingent shares + non-participating RSUs, 10-K EPS note)"
+BGC,2024-12-31,499.4,59.6,results/share_count_bridge.csv
+BGC,2025-12-31,487.9,59.1,results/share_count_bridge.csv
+BGC,2026-09-30,483.5,63.5,results/share_count_bridge.csv (Q3 2026 10-Q)
+TP ICAP,2023-12-31,762.6,32.236353,"788.7m issued less 16.6m treasury less 9.5m EBT (FY2024 ARA EPS note); awards = DBP 9,102,399 + LTIP 2,907,575 + RSP 5,114,743 + SEAP 7,566,395 + SAYE 7,548,639 (FY2024 ARA note 34); cash-settled GELP excluded"
+TP ICAP,2024-12-31,750.8,49.547564,"795.4m issued less 38.7m treasury less 5.9m EBT (FY2025 ARA EPS note); awards = GEP 18,345,032 + DBP 9,664,117 + RSP 6,954,166 + SEAP 6,934,704 + SAYE 7,649,545 (FY2024 ARA note 34 and FY2025 ARA note 31); includes 12.9m GELP awards exchanged into equity in April 2024"
+TP ICAP,2025-12-31,732.5,47.958528,"795.4m issued less 50.8m treasury less 12.1m EBT (H1 2026 report EPS note; treasury also FY2025 ARA note 30); awards per FY2025 ARA note 31"
+TP ICAP,2026-06-30,718.5,,"795.4m issued less 65,476,949 treasury less 11,404,669 EBT (H1 2026 report note 21); award balances not disclosed at the half year"
+Tradition,2023-12-31,7.478270,0.511000,"CFT 2024 annual report: 7,746,385 issued less 268,115 treasury; 511,000 options outstanding (note 19)"
+Tradition,2024-12-31,7.677328,0.324165,"CFT 2024/2025 annual reports: 8,092,385 issued less 415,057 treasury; 324,165 options"
+Tradition,2025-12-31,7.621270,0.373605,"CFT 2025 annual report: 8,007,202 issued less 385,932 treasury; 373,605 options"

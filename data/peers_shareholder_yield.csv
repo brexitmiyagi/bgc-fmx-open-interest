@@ -1,0 +1,4 @@
+company,dividend_per_share,dividend_ccy,price,price_date,share_count_change_yoy,source
+TP ICAP,16.8,GBp,334.438,2026-12-10,-0.0264,"FY2025 dividend 16.8p (Alliance News via AJ Bell, 12 Mar 2026); share change YoY -2.64% (stockanalysis.com statistics, updated 5 Dec 2026, basic shares); new GBP80m buyback"
+Compagnie Financiere Tradition,7.50,CHF,245.0,2026-12-10,-0.0042,"FY2025 dividend CHF 7.50 approved at 21 May 2026 AGM (newsfilecorp); share change YoY -0.42% (stockanalysis.com, updated 18 Oct 2026)"
+BGC,0.08,USD,11.77,2026-12-09,,"$0.02 quarterly dividend; share change from fully diluted shares for adjusted earnings (bgc_quarterly.csv)"

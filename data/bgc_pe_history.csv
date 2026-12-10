@@ -1,0 +1,9 @@
+date,price,adj_eps_trailing,soft,note
+2019-12-31,5.94,0.61,0,FY2019 post-tax adjusted EPS $0.61 (4Q2019 release; FY2018 $0.70)
+2020-09-30,2.40,0.57,1,trough month-end in the 2020 earnings decline; FY2020 EPS used
+2020-12-31,4.00,0.57,1,FY2020 EPS fell to $0.57 from $0.61
+2021-12-31,4.65,0.65,0,
+2022-12-31,3.77,0.69,1,2022 brokerage revenue -2.6%
+2023-12-31,7.22,0.82,0,
+2024-12-31,9.06,0.99,0,
+2025-12-31,8.93,1.18,0,
